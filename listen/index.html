@@ -46,7 +46,12 @@ h1 .es{display:block;font-size:20px;font-weight:600;opacity:.9;margin-top:2px}
 .big{text-align:center}
 .ti{text-align:center}
 .by{text-align:center;line-height:1.15}
-.brand{margin:26px auto 0;padding-top:18px;border-top:1px solid rgba(214,168,74,.45);max-width:420px;text-align:center}</style></head><body><div id="bgi"></div><main>
+.brand{margin:26px auto 0;padding-top:18px;border-top:1px solid rgba(214,168,74,.45);max-width:420px;text-align:center}
+#tw{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+#bgi{animation:drift 24s ease-in-out infinite alternate;transform-origin:50% 40%}
+@keyframes drift{0%{transform:scale(1.04) translate(0,0)}33%{transform:scale(1.14) translate(-2.5%,1.5%)}66%{transform:scale(1.10) translate(2.5%,-1%)}100%{transform:scale(1.18) translate(-1%,-2%)}}
+@media (prefers-reduced-motion:reduce){#bgi{animation:none}}
+</style></head><body><div id="bgi"></div><canvas id="tw" aria-hidden="true"></canvas><main>
 <div class="top"><img src="img/logo2.jpg" alt="PROMPTU AI STUDIOS" width="650" height="480">
 <h1>Listen &amp; Buy<span class="es">Escucha y Compra</span></h1>
 <p class="lead">82 Original Songs • Free 45-Second Previews<br>82 Canciones Originales • Muestras Gratis de 45 Segundos</p></div>
@@ -330,4 +335,5 @@ document.querySelectorAll('.tr .pl').forEach(b=>b.addEventListener('click',()=>{
 }));
 au.addEventListener('timeupdate',()=>{if(cur&&au.duration)cur.querySelector('.bar s').style.width=(au.currentTime/au.duration*100)+'%'});
 au.addEventListener('ended',()=>{const n=cur&&cur.nextElementSibling;stop();if(n)n.querySelector('.pl').click()});
-</script></body></html>
+</script><script src="../fx.js" defer></script>
+</body></html>
