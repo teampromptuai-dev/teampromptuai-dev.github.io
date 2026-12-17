@@ -1,6 +1,6 @@
 /* PROMPTU AI STUDIOS — música de fondo (archivo ya preparado a volumen bajo, en bucle) */
 (function(){
-  var OPTS = ['bgm/aurelia-lounge-bg.mp3','bgm/o08-dark-matter.mp3','bgm/o05-warp-drive.mp3','bgm/w05-fire-of-our-name.mp3'];
+  var OPTS = ['bgm/aurelia-completa-bg.mp3','bgm/aurelia-lounge-bg.mp3','bgm/o08-dark-matter.mp3','bgm/o05-warp-drive.mp3','bgm/w05-fire-of-our-name.mp3'];
   var pick = 0; try { var c = parseInt(new URLSearchParams(location.search).get('c'), 10); if (c >= 1 && c <= OPTS.length) pick = c - 1; } catch(e){}
   var SRC = OPTS[pick], VOL = 1, KEY = 'promptu_bgm';
   var off = false; try { off = localStorage.getItem(KEY) === 'off'; } catch(e){}
