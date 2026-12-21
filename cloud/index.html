@@ -101,7 +101,10 @@ h2::before,h2::after{content:"";flex:1;height:1px;background:linear-gradient(90d
 .infra .chip{font-size:13px;padding:7px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07)}
 footer{text-align:center;margin-top:46px;font-size:12px;color:var(--mute);line-height:1.8}
 footer a{color:#ffe7a8;text-decoration:none}
-footer img{width:44px;height:44px;border-radius:50%;display:block;margin:0 auto 8px;opacity:.9}
+footer .brand{width:min(220px,60vw);height:auto;display:block;margin:0 auto 14px;border-radius:14px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+footer p{margin:0;text-align:center}
+footer .gap{margin-top:10px}
+footer a{white-space:nowrap}
 .tm{font-size:11px;color:#8b8579;max-width:680px;margin:10px auto 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -219,10 +222,13 @@ footer img{width:44px;height:44px;border-radius:50%;display:block;margin:0 auto 
  </div>
 
  <footer>
-  <img src="../img/icon.png" alt="">
-  PROMPTU Cloud is in development · Planned for 2027<br>
-  PROMPTU AI STUDIOS™ · <a href="https://teampromptuai-dev.github.io/">teampromptuai-dev.github.io</a><br>
-  Questions? <a href="mailto:team.promptuai@gmail.com">team.promptuai@gmail.com</a>
+  <img class="brand" src="../img/promptu-logo-official.webp" alt="PROMPTU AI STUDIOS official logo" width="480" height="355" loading="lazy">
+  <p>PROMPTU Cloud is in development</p>
+  <p>Planned for 2027</p>
+  <p class="gap">PROMPTU AI STUDIOS™</p>
+  <p><a href="https://teampromptuai-dev.github.io/">teampromptuai-dev.github.io</a></p>
+  <p class="gap">Questions?</p>
+  <p><a href="mailto:team.promptuai@gmail.com">team.promptuai@gmail.com</a></p>
   <p class="tm">Features and plans described here may change before launch. Cloudflare and the Cloudflare logo are trademarks and/or registered trademarks of Cloudflare, Inc. in the United States and other jurisdictions. PROMPTU Cloud is not affiliated with or endorsed by Cloudflare, Inc.</p>
  </footer>
 </main>
