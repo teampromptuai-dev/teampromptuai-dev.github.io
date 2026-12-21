@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PROMPTU Cloud · The secure cloud for AI creators · Coming 2027</title>
+<meta name="description" content="PROMPTU Cloud: secure cloud storage for AI creators, with ScreenVeil file scanning and JEX agent protection built in. Coming 2027. Join the waitlist.">
+<meta property="og:title" content="PROMPTU Cloud · Coming 2027">
+<meta property="og:description" content="The secure cloud for AI creators. Storage with built-in protection. Join the waitlist.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROMPTU AI STUDIOS">
+<meta property="og:url" content="https://teampromptuai-dev.github.io/cloud/">
+<meta property="og:image" content="https://teampromptuai-dev.github.io/img/og-v3.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070a14">
+<link rel="icon" href="../img/icon.png">
+<style>
+@font-face{font-family:Cinzel;src:url(../cinzel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Mont;src:url(../mont.woff2) format("woff2");font-display:swap}
+:root{--gold:#e9c46a;--gold2:#b98a2e;--ink:#f4efe4;--mute:#c9c2b4;--teal:#3fd0e0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#05070e;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:Mont,system-ui,sans-serif;color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.55}
+.sky{position:fixed;inset:0;z-index:-3;background:#03050b url(../img/orion-sky.webp) center/cover no-repeat;opacity:.55}
+#tw{position:fixed;inset:0;z-index:-2;width:100%;height:100%;pointer-events:none}
+.veil{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(60% 40% at 15% 15%,rgba(64,110,255,.18),transparent 70%),
+ radial-gradient(55% 35% at 90% 40%,rgba(30,200,220,.12),transparent 70%),
+ radial-gradient(60% 40% at 50% 100%,rgba(255,150,40,.14),transparent 70%),
+ linear-gradient(180deg,rgba(3,5,11,.35),rgba(3,5,11,.7))}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 48px}
+.top{display:flex;justify-content:center;padding:18px 0 4px}
+.top a{color:var(--mute);font-size:13px;text-decoration:none;border:1px solid rgba(233,196,106,.35);padding:6px 14px;border-radius:20px;background:rgba(255,255,255,.06)}
+.top a:hover{border-color:var(--gold);color:#fff}
+.hero{text-align:center;padding:42px 0 26px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.16em;padding:5px 12px;border-radius:20px;
+ background:rgba(233,196,106,.16);border:1px solid rgba(233,196,106,.6);color:#ffe7a8;text-transform:uppercase}
+.hero .logo{width:84px;height:84px;margin:22px auto 12px;display:block;filter:drop-shadow(0 0 22px rgba(63,208,224,.45))}
+h1{font-family:Cinzel,serif;font-weight:700;font-size:clamp(34px,8vw,60px);letter-spacing:.04em;line-height:1.1;
+ background:linear-gradient(90deg,#fff3c4,var(--gold),#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(18px,4.4vw,24px);font-weight:600;margin:14px auto 10px;max-width:640px}
+.hero .sub{color:var(--mute);font-size:15px;max-width:620px;margin:0 auto}
+.cta{display:inline-block;margin-top:24px;padding:14px 28px;border-radius:30px;background:linear-gradient(135deg,#f3d58a,var(--gold) 50%,var(--gold2));
+ color:#0a0c14;font-weight:700;text-decoration:none;font-size:15px;box-shadow:0 8px 26px rgba(233,196,106,.35);transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+h2{font-family:Cinzel,serif;font-size:14px;letter-spacing:.22em;text-align:center;margin:52px 0 18px;text-transform:uppercase;
+ background:linear-gradient(90deg,#fff3c4,var(--gold),#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent;
+ display:flex;align-items:center;gap:12px}
+h2::before,h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(233,196,106,.7),transparent)}
+.intro{text-align:center;color:var(--mute);max-width:660px;margin:-6px auto 22px;font-size:15px}
+.card{border-radius:20px;padding:22px 20px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.04));
+ border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+ box-shadow:0 10px 32px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.14)}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}}
+.card h3{font-size:16px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card p{color:var(--mute);font-size:14px}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:12px;background:rgba(63,208,224,.14);border:1px solid rgba(63,208,224,.45)}
+.ico svg{width:22px;height:22px;stroke:#bff4fa;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.step{position:relative;padding-top:26px}
+.step .n{position:absolute;top:-12px;left:20px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;
+ background:var(--gold);color:#0a0c14;box-shadow:0 0 14px rgba(233,196,106,.6)}
+.soon{display:inline-block;font-size:10px;letter-spacing:.12em;padding:2px 8px;border-radius:20px;background:rgba(233,196,106,.18);border:1px solid rgba(233,196,106,.6);color:#ffe7a8;font-weight:600}
+.live{display:inline-block;font-size:10px;letter-spacing:.12em;padding:2px 8px;border-radius:20px;background:rgba(63,208,224,.15);border:1px solid rgba(63,208,224,.6);color:#bff4fa;font-weight:600}
+.shield{border-color:rgba(233,196,106,.45)}
+.shield .tag{font-family:Cinzel,serif;font-size:12px;letter-spacing:.14em;color:#ffe7a8;margin-top:10px}
+/* plans */
+.plans{display:grid;gap:16px;grid-template-columns:1fr;align-items:stretch}
+@media (min-width:860px){.plans{grid-template-columns:1fr 1.08fr 1fr;align-items:center}}
+.plan{display:flex;flex-direction:column;text-align:center}
+.plan .name{font-family:Cinzel,serif;font-size:24px;letter-spacing:.08em;margin:6px 0 2px}
+.plan .for{color:var(--mute);font-size:13px;min-height:38px}
+.plan .gb{font-size:30px;font-weight:700;margin:12px 0 0;color:#fff}
+.plan .gb small{display:block;font-size:12px;font-weight:500;color:var(--mute);margin-top:2px}
+.plan ul{list-style:none;text-align:left;margin:16px 0 4px;display:grid;gap:9px;font-size:14px}
+.plan li{display:flex;gap:9px;align-items:flex-start}
+.plan li::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;border-radius:50%;
+ background:radial-gradient(circle,var(--gold) 0 35%,rgba(233,196,106,.25) 36% 100%)}
+.plan li.no{color:#8b8579}
+.plan li.no::before{background:rgba(255,255,255,.12)}
+.pro{border:1.5px solid var(--gold);box-shadow:0 0 0 1px rgba(233,196,106,.25),0 14px 44px rgba(233,196,106,.22);
+ background:linear-gradient(160deg,rgba(233,196,106,.16),rgba(255,255,255,.05) 55%)}
+.pro .rec{align-self:center;font-size:11px;letter-spacing:.16em;font-weight:700;padding:4px 12px;border-radius:20px;background:var(--gold);color:#0a0c14;margin-top:-34px;margin-bottom:12px;box-shadow:0 4px 16px rgba(233,196,106,.45)}
+.pro{order:-1;margin-top:14px}
+@media (min-width:860px){.pro{order:0;margin-top:0;padding-top:30px;padding-bottom:30px}}
+.note{text-align:center;color:var(--mute);font-size:13px;margin-top:14px}
+/* founders */
+.founders{text-align:center;border-color:rgba(233,196,106,.5)}
+.founders ul{list-style:none;display:grid;gap:10px;margin:14px auto 0;max-width:520px;text-align:left;font-size:15px}
+.founders li{display:flex;gap:10px}
+.founders li b{color:#ffe7a8}
+/* form */
+.formbox{padding:16px 12px 6px}
+.formbox iframe{width:100%;border:0;min-height:560px;background:transparent}
+/* infra */
+.infra{text-align:center}
+.infra .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
+.infra .chip{font-size:13px;padding:7px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07)}
+footer{text-align:center;margin-top:46px;font-size:12px;color:var(--mute);line-height:1.8}
+footer a{color:#ffe7a8;text-decoration:none}
+footer img{width:44px;height:44px;border-radius:50%;display:block;margin:0 auto 8px;opacity:.9}
+.tm{font-size:11px;color:#8b8579;max-width:680px;margin:10px auto 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div><canvas id="tw" aria-hidden="true"></canvas><div class="veil"></div>
+<main class="wrap">
+ <div class="top"><a href="../">← PROMPTU AI STUDIOS</a></div>
+
+ <section class="hero">
+  <span class="pill">★ Coming 2027</span>
+  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".55" stop-color="#e9c46a"/><stop offset="1" stop-color="#b98a2e"/></linearGradient></defs>
+   <path d="M18 46h30a11 11 0 0 0 1.5-21.9A15 15 0 0 0 20.6 21 12.5 12.5 0 0 0 18 46z" fill="none" stroke="url(#lg)" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M33 26l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z" fill="url(#lg)" opacity=".95"/></svg>
+  <h1>PROMPTU Cloud</h1>
+  <p class="lead">The secure cloud for AI creators.</p>
+  <p class="sub">Store your songs, videos, images, prompts and characters in one place, with security built in. Every file is checked on the way in, and your AI agents stay protected.</p>
+  <a class="cta" href="#waitlist">Join the waitlist</a>
+ </section>
+
+ <h2>What it is</h2>
+ <div class="grid g3">
+  <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6.2 9 4.5 4.5 0 0 0 7 18z"/></svg></div>
+   <h3>Cloud storage</h3><p>Space for everything you create with AI, organized by project and character, ready on your phone, tablet or computer.</p></div>
+  <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+   <h3>Protection built in</h3><p>The PROMPTU Shield scans what you upload and guards the AI agents you work with. No extra apps to install.</p></div>
+  <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+   <h3>Your creative library</h3><p>Save and reuse your best prompts, styles and characters, so every new project starts from your own work.</p></div>
+ </div>
+
+ <h2>Who it's for</h2>
+ <p class="intro">Musicians, filmmakers, designers, developers and small studios who create with AI and want their work stored safely, without giving up control of it.</p>
+
+ <h2>How it works</h2>
+ <div class="grid g3">
+  <div class="card step"><span class="n">1</span><h3>Upload</h3><p>Add files from any device. Your space grows every year you stay with us.</p></div>
+  <div class="card step"><span class="n">2</span><h3>Scanned on the way in</h3><p>ScreenVeil Shield checks each file for malware, hidden data, AI-generated content and deepfakes.</p></div>
+  <div class="card step"><span class="n">3</span><h3>Stored and protected</h3><p>Your files stay in your space. JEX Personal watches the AI agents you connect, so they only do what you allow.</p></div>
+ </div>
+
+ <h2>The PROMPTU Shield</h2>
+ <p class="intro">What Google Drive, iCloud and other storage services don't include: security made by PROMPTU AI STUDIOS, inside every plan.</p>
+ <div class="grid g2">
+  <div class="card shield"><h3>ScreenVeil Shield <span class="soon">★ COMING SOON</span></h3>
+   <p>File-threat scanning for everything you upload: malware, hidden or encrypted data, AI-generated media and deepfakes. It is a light edition of ScreenVeil, our upcoming security product, and it joins JEX inside PROMPTU Cloud.</p>
+   <p class="tag">SECURITY DELAYED IS SECURITY DENIED</p></div>
+  <div class="card shield"><h3>JEX Personal <span class="live">POWERED BY JEX ENGINE</span></h3>
+   <p>Protection for the AI agents you connect: it stops prompt injection and blocks actions you didn't approve. Threat updates arrive twice a day, automatically.</p>
+   <p class="tag">WHEN THEY REACT, WE'VE ALREADY PREVENTED IT</p></div>
+ </div>
+ <p class="note">Want the full protection? PROMPTU Cloud members get special member pricing on the complete ScreenVeil and JEX Engine products, and the bigger the plan, the bigger the benefit.</p>
+
+ <h2>Three plans</h2>
+ <p class="intro">Every plan includes the PROMPTU Shield and grows with you: each year you renew, you get more space at no extra cost, up to your plan's limit.</p>
+ <div class="plans">
+  <div class="card plan">
+   <div class="name">Basic</div><div class="for">For getting started</div>
+   <div class="gb">100 GB<small>grows to 200 GB as you renew</small></div>
+   <ul>
+    <li>Cloud storage on any device</li>
+    <li>ScreenVeil Shield: malware scanning</li>
+    <li>Creative library for prompts and characters</li>
+    <li>Member pricing on ScreenVeil and JEX Engine</li>
+    <li class="no">JEX Personal not included</li>
+   </ul>
+  </div>
+  <div class="card plan pro">
+   <span class="rec">★ RECOMMENDED</span>
+   <div class="name">Pro</div><div class="for">For creators who work with AI every day</div>
+   <div class="gb">200 GB<small>grows to 400 GB as you renew</small></div>
+   <ul>
+    <li>Everything in Basic</li>
+    <li>ScreenVeil Shield: full scanning, including deepfakes and hidden data</li>
+    <li>JEX Personal for 2 AI agents</li>
+    <li>Higher member pricing on ScreenVeil and JEX Engine</li>
+    <li>Preferred email support</li>
+   </ul>
+  </div>
+  <div class="card plan">
+   <div class="name">Ultra</div><div class="for">For studios and heavy libraries</div>
+   <div class="gb">1 TB<small>grows to 1.25 TB as you renew</small></div>
+   <ul>
+    <li>Everything in Pro</li>
+    <li>Double the monthly ScreenVeil scans</li>
+    <li>JEX Personal for 5 AI agents</li>
+    <li>Best member pricing on ScreenVeil and JEX Engine</li>
+    <li>Priority support and new features 30 days early</li>
+   </ul>
+  </div>
+ </div>
+ <p class="note">Pricing will be announced with the founders' pre-sale. You can move between plans at any time.</p>
+
+ <h2>Founders' pre-sale</h2>
+ <div class="card founders">
+  <p>Before launch we will open a limited pre-sale for founding members. People on the waitlist hear about it first.</p>
+  <ul>
+   <li>★ <span><b>Best launch offer</b> on your first year</span></li>
+   <li>★ <span><b>Founder badge</b> on your account</span></li>
+   <li>★ <span><b>Price locked for 3 years</b>, even if prices go up</span></li>
+  </ul>
+ </div>
+
+ <h2 id="waitlist">Join the waitlist</h2>
+ <p class="intro">Leave your email and we'll let you know before the pre-sale opens. No spam, just PROMPTU Cloud news.</p>
+ <div class="card formbox">
+  <iframe data-tally-src="https://tally.so/embed/jexbxQ?hideTitle=1&transparentBackground=1&dynamicHeight=1&utm_source=website" loading="lazy" title="PROMPTU Cloud waitlist"></iframe>
+ </div>
+ <p class="note">Form not loading? <a href="https://tally.so/r/jexbxQ?utm_source=website" style="color:#ffe7a8">Open the waitlist here</a>.</p>
+
+ <h2>Built on trusted infrastructure</h2>
+ <div class="card infra">
+  <p class="sub" style="color:var(--mute)">PROMPTU Cloud is being designed to run on the global network of Cloudflare® and on enterprise-grade object storage, with PROMPTU security on top.</p>
+  <div class="row"><span class="chip">Cloudflare® global network</span><span class="chip">Encrypted object storage</span><span class="chip">ScreenVeil Shield</span><span class="chip">JEX Engine</span></div>
+ </div>
+
+ <footer>
+  <img src="../img/icon.png" alt="">
+  PROMPTU Cloud is in development · Planned for 2027<br>
+  PROMPTU AI STUDIOS™ · <a href="https://teampromptuai-dev.github.io/">teampromptuai-dev.github.io</a><br>
+  Questions? <a href="mailto:team.promptuai@gmail.com">team.promptuai@gmail.com</a>
+  <p class="tm">Features and plans described here may change before launch. Cloudflare and the Cloudflare logo are trademarks and/or registered trademarks of Cloudflare, Inc. in the United States and other jurisdictions. PROMPTU Cloud is not affiliated with or endorsed by Cloudflare, Inc.</p>
+ </footer>
+</main>
+<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script>
+// fallback: load iframes directly if the Tally script is blocked
+setTimeout(()=>{document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(f=>f.src=f.dataset.tallySrc)},2500);
+</script>
+<script src="../fx.js" defer></script>
+</body>
+</html>
