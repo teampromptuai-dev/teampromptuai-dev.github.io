@@ -51,6 +51,10 @@ h1 .es{display:block;font-size:20px;font-weight:600;opacity:.9;margin-top:2px}
 #bgi{animation:drift 24s ease-in-out infinite alternate;transform-origin:50% 40%}
 @keyframes drift{0%{transform:scale(1.04) translate(0,0)}33%{transform:scale(1.14) translate(-2.5%,1.5%)}66%{transform:scale(1.10) translate(2.5%,-1%)}100%{transform:scale(1.18) translate(-1%,-2%)}}
 @media (prefers-reduced-motion:reduce){#bgi{animation:none}}
+
+/* sin palabras sueltas al final de los párrafos */
+p,li,small,.lead,.edge,.intro,.note,.tag,.tag b,.tag span{text-wrap:pretty}
+h1,h2,h3,.division b,.division small,.btn .t b,.btn .t small,.feature p,.by{text-wrap:balance}
 </style></head><body><div id="bgi"></div><canvas id="tw" aria-hidden="true"></canvas><main>
 <div class="top"><img src="img/logo2.jpg" alt="PROMPTU AI STUDIOS" width="650" height="480">
 <h1>Listen &amp; Buy<span class="es">Escucha y Compra</span></h1>

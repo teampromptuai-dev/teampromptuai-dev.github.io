@@ -36,7 +36,7 @@ body{font-family:Mont,system-ui,sans-serif;color:var(--ink);min-height:100vh;-we
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.16em;padding:5px 12px;border-radius:20px;
  background:rgba(233,196,106,.16);border:1px solid rgba(233,196,106,.6);color:#ffe7a8;text-transform:uppercase}
 .hero .logo{width:min(190px,48vw);height:auto;margin:18px auto 6px;display:block;mix-blend-mode:screen}
-.by{font-family:Cinzel,serif;font-size:12px;letter-spacing:.24em;color:#e9c46a;margin-top:6px}
+.by{font-family:Cinzel,serif;font-size:min(12px,3vw);letter-spacing:.16em;color:#e9c46a;margin-top:6px;white-space:nowrap}
 .edge{color:#bff4fa;font-size:14px;font-weight:600;letter-spacing:.02em;margin:0 auto 10px;max-width:560px}
 .motto{font-size:12px;letter-spacing:.22em;color:#ffe7a8;margin-top:6px;font-weight:600}
 h1{font-family:Cinzel,serif;font-weight:700;font-size:clamp(34px,8vw,60px);letter-spacing:.04em;line-height:1.1;
@@ -108,6 +108,10 @@ footer .gap{margin-top:10px}
 footer a{white-space:nowrap}
 .tm{font-size:11px;color:#8b8579;max-width:680px;margin:10px auto 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* sin palabras sueltas al final de los párrafos */
+p,li,small,.lead,.edge,.intro,.note,.tag,.tag b,.tag span{text-wrap:pretty}
+h1,h2,h3,.division b,.division small,.btn .t b,.btn .t small,.feature p,.by{text-wrap:balance}
 </style>
 </head>
 <body>
@@ -119,7 +123,7 @@ footer a{white-space:nowrap}
   <span class="pill">★ Coming 2027</span>
   <img class="logo" src="../img/cloud-emblem.webp" alt="PROMPTU Cloud emblem" width="480" height="480">
   <h1>PROMPTU Cloud</h1>
-  <div class="by">BY PROMPTU AI STUDIOS<br>VIRTUAL WORLDS</div>
+  <div class="by">BY PROMPTU AI STUDIOS · VIRTUAL WORLDS</div>
   <p class="lead">Your creative cloud, protected by ScreenVeil and JEX.</p>
   <p class="edge">Storage from gigabytes to terabytes, on a global edge network, shielded from rogue AI agents.</p>
   <p class="sub">Store your songs, videos, images, prompts and characters in one place, with security built in. Every file is checked on the way in, and your AI agents stay protected.</p>
