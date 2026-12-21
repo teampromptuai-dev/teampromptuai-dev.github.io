@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PROMPTU AI STUDIOS">
 <meta property="og:url" content="https://teampromptuai-dev.github.io/cloud/">
-<meta property="og:image" content="https://teampromptuai-dev.github.io/img/og-v3.jpg">
+<meta property="og:image" content="https://teampromptuai-dev.github.io/img/og-cloud.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070a14">
 <link rel="icon" href="../img/icon.png">
@@ -35,7 +35,9 @@ body{font-family:Mont,system-ui,sans-serif;color:var(--ink);min-height:100vh;-we
 .hero{text-align:center;padding:42px 0 26px}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.16em;padding:5px 12px;border-radius:20px;
  background:rgba(233,196,106,.16);border:1px solid rgba(233,196,106,.6);color:#ffe7a8;text-transform:uppercase}
-.hero .logo{width:84px;height:84px;margin:22px auto 12px;display:block;filter:drop-shadow(0 0 22px rgba(63,208,224,.45))}
+.hero .logo{width:min(190px,48vw);height:auto;margin:18px auto 6px;display:block;mix-blend-mode:screen}
+.by{font-family:Cinzel,serif;font-size:12px;letter-spacing:.24em;color:#e9c46a;margin-top:6px}
+.motto{font-size:12px;letter-spacing:.22em;color:#ffe7a8;margin-top:6px;font-weight:600}
 h1{font-family:Cinzel,serif;font-weight:700;font-size:clamp(34px,8vw,60px);letter-spacing:.04em;line-height:1.1;
  background:linear-gradient(90deg,#fff3c4,var(--gold),#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lead{font-size:clamp(18px,4.4vw,24px);font-weight:600;margin:14px auto 10px;max-width:640px}
@@ -110,10 +112,10 @@ footer img{width:44px;height:44px;border-radius:50%;display:block;margin:0 auto 
 
  <section class="hero">
   <span class="pill">★ Coming 2027</span>
-  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".55" stop-color="#e9c46a"/><stop offset="1" stop-color="#b98a2e"/></linearGradient></defs>
-   <path d="M18 46h30a11 11 0 0 0 1.5-21.9A15 15 0 0 0 20.6 21 12.5 12.5 0 0 0 18 46z" fill="none" stroke="url(#lg)" stroke-width="3" stroke-linejoin="round"/>
-   <path d="M33 26l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z" fill="url(#lg)" opacity=".95"/></svg>
+  <img class="logo" src="../img/cloud-emblem.webp" alt="PROMPTU Cloud emblem" width="480" height="480">
   <h1>PROMPTU Cloud</h1>
+  <div class="by">BY PROMPTU AI STUDIOS</div>
+  <div class="motto">INTELLIGENT · SECURE · SCALABLE</div>
   <p class="lead">The secure cloud for AI creators.</p>
   <p class="sub">Store your songs, videos, images, prompts and characters in one place, with security built in. Every file is checked on the way in, and your AI agents stay protected.</p>
   <a class="cta" href="#waitlist">Join the waitlist</a>
