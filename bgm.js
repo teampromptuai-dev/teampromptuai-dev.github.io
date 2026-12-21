@@ -1,6 +1,6 @@
-/* PROMPTU AI STUDIOS — música de fondo de la página principal: Aurelia Lounge (desde 0:17, volumen bajo, fade al final, en bucle). Solo index.html, nunca en /listen. */
+/* PROMPTU AI STUDIOS — música de fondo de la página principal: Aurelia Lounge (desde 0:17, volumen bajo, fade al final, en bucle). Página principal y /cloud (sala de espera), nunca en /listen. */
 (function(){
-  var SRC = 'bgm/aurelia-lounge.mp3?v=1', VOL = 1, KEY = 'promptu_bgm';
+  var SRC = '/bgm/aurelia-lounge.mp3?v=1', VOL = 1, KEY = 'promptu_bgm';
   var off = false; try { off = localStorage.getItem(KEY) === 'off'; } catch(e){}
 
   var au = new Audio(); au.loop = true; au.preload = 'none'; au.src = SRC;
