@@ -133,6 +133,7 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
 .pagehead b{display:block;font-family:Cinzel,serif;font-size:30px;letter-spacing:.2em;color:#ffe7a8}
 .pagehead small{display:block;color:var(--mute);font-size:12.5px;margin-top:6px}
 .pill{margin:0 0 12px;padding:16px 18px;text-align:center;border-radius:16px;border:1px solid rgba(233,196,106,.3);background:rgba(255,255,255,.04)}.pill b{display:block;font-family:Cinzel,serif;letter-spacing:.14em;color:#ffe7a8;font-size:15px}.pill u{display:block;text-decoration:none;font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;color:rgba(255,231,168,.7);margin-bottom:4px}.pill small{display:block;color:var(--ink);font-size:13.5px;margin-top:6px;line-height:1.5}
+.sitemap{margin-top:72px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);text-align:left}.sitemap .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px}.sitemap b{display:block;font-family:Cinzel,serif;font-size:11.5px;letter-spacing:.2em;color:rgba(244,239,228,.55);margin-bottom:10px;font-weight:500}.sitemap a{display:block;color:rgba(244,239,228,.88);text-decoration:none;font-size:13.5px;padding:5px 0}.sitemap .trust,.sitemap .copy{text-align:center;font-size:11.5px;color:var(--mute);margin:28px 0 0;letter-spacing:.04em}.sitemap .copy{margin-top:8px;opacity:.75}
 .mini{display:flex;justify-content:center;gap:18px;margin-top:28px}
 .mini a{color:var(--mute);font-size:12px;text-decoration:none;letter-spacing:.08em}
 
@@ -155,8 +156,10 @@ h2::before,h2::after{background:linear-gradient(90deg,transparent,rgba(255,255,2
 .drawer{background:rgba(16,20,34,.86)!important;border-right:1px solid rgba(255,255,255,.12)!important}
 .drawer a{background:none!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.08)!important;border-radius:0!important;margin:0!important;padding:13px 6px!important}
 .drawer a i{display:none}
+.drawer a .th{width:34px;height:34px;border-radius:8px;object-fit:cover;flex:none;margin-right:2px}
 .drawer .grp{color:rgba(244,239,228,.55)!important;font-size:11.5px!important;margin-top:22px!important}
 .back{color:rgba(244,239,228,.8)!important}
+.socials a{border-color:rgba(255,255,255,.25)!important;box-shadow:none!important}
 .feature{border-color:rgba(255,255,255,.16)!important;box-shadow:none!important}
 </style>
 </head>
@@ -168,18 +171,18 @@ h2::before,h2::after{background:linear-gradient(90deg,transparent,rgba(255,255,2
 <nav class="drawer" id="drawer" aria-label="Site menu" inert>
  <a href="/preview/"><i>⌂</i>Home</a>
  <div class="grp">MUSIC</div>
- <a href="/listen/"><i>🎧</i>Listen free + buy</a>
- <a href="/preview/music/#auren"><i>🔥</i>AUREN WORLD</a>
- <a href="/preview/music/#orion"><i>✦</i>Signal From Orion</a>
- <a href="/preview/music/#espanol"><i>🎶</i>En Español</a>
- <a href="/preview/music/#collection"><i>💿</i>The Collection</a>
+ <a href="/listen/"><img class="th" src="/img/kael-lyra.webp" alt="" loading="lazy">Listen free + buy</a>
+ <a href="/preview/music/#auren"><img class="th" src="/img/auren.webp" alt="" loading="lazy">AUREN WORLD</a>
+ <a href="/preview/music/#orion"><img class="th" src="/img/signal.webp" alt="" loading="lazy">Signal From Orion</a>
+ <a href="/preview/music/#espanol"><img class="th" src="/img/fiesta.webp" alt="" loading="lazy">En Español</a>
+ <a href="/preview/music/#collection"><img class="th" src="/img/collection.webp" alt="" loading="lazy">The Collection</a>
  <div class="grp">FILMS</div>
- <a href="/preview/films/"><i>▶️</i>Watch our films</a>
+ <a href="/preview/films/"><img class="th" src="/img/door-films.webp" alt="" loading="lazy">Watch our films</a>
  <div class="grp">VIRTUAL WORLDS</div>
- <a href="/preview/security/#jex"><i>🛡️</i>JEX Engine</a>
- <a href="/preview/security/#screenveil"><i>👁️</i>ScreenVeil</a>
- <a href="/cloud/"><i>☁️</i>PROMPTU Cloud</a>
- <a href="/preview/worlds/#business"><i>💼</i>AI Business Tools</a>
+ <a href="/preview/security/#jex"><img class="th" src="/img/jexpro.webp" alt="" loading="lazy">JEX Engine</a>
+ <a href="/preview/security/#screenveil"><img class="th" src="/img/screenveil.webp" alt="" loading="lazy">ScreenVeil</a>
+ <a href="/cloud/"><img class="th" src="/img/cloud.webp" alt="" loading="lazy">PROMPTU Cloud</a>
+ <a href="/preview/worlds/#business"><img class="th" src="/img/aba.webp" alt="" loading="lazy">AI Business Tools</a>
  <div class="grp">STUDIO</div>
  <a href="/preview/about/#about"><i>✦</i>About us</a>
  <a href="/preview/about/#what"><i>🎯</i>What we do</a>
@@ -196,7 +199,12 @@ h2::before,h2::after{background:linear-gradient(90deg,transparent,rgba(255,255,2
  <div class="ma"></div>
  <h2 id="business">AI BUSINESS TOOLS</h2>
  <a class="btn gold" href="https://promptuai.gumroad.com/l/scgnzx"><img src="/img/aba.webp" alt="" width="56" height="56"><span class="t"><b>Autonomous Business Architect</b></span></a>
-<footer>AI-generated Products &amp; Services<br>PROMPTU AI STUDIOS™ · © 2026<br>All rights reserved<div class="mini"><a href="/preview/about/">About</a><a href="mailto:team.promptuai@gmail.com">Contact</a><a href="/legal/">Terms · Privacy · Refunds</a></div></footer></main><script>
+<footer class="sitemap"><div class="cols">
+ <div><b>MUSIC</b><a href="/listen/">Listen free + buy</a><a href="/preview/music/#auren">AUREN WORLD</a><a href="/preview/music/#orion">Signal From Orion</a><a href="/preview/music/#espanol">En Español</a><a href="/preview/music/#collection">The Collection</a></div>
+ <div><b>FILMS</b><a href="/preview/films/">Watch our films</a><a href="https://www.tiktok.com/@promptu.ai">TikTok</a><a href="https://www.youtube.com/channel/UCEr0RDHDqLZxssr6cW4A5Fg">YouTube</a><a href="https://www.instagram.com/promptu_ai_studios">Instagram</a></div>
+ <div><b>VIRTUAL WORLDS</b><a href="/preview/security/#jex">JEX Engine</a><a href="/preview/security/#screenveil">ScreenVeil</a><a href="/cloud/">PROMPTU Cloud</a><a href="/preview/worlds/#business">AI Business Tools</a></div>
+ <div><b>STUDIO</b><a href="/preview/about/#about">About us</a><a href="/preview/about/#what">What we do</a><a href="/preview/about/#how">How we work</a><a href="mailto:team.promptuai@gmail.com">Contact</a><a href="/legal/">Terms · Privacy · Refunds</a></div>
+</div><p class="trust">Secure checkout by Gumroad · Instant download</p><p class="copy">AI-generated Products &amp; Services · PROMPTU AI STUDIOS™ · © 2026</p></footer></main><script>
 (()=>{const b=document.getElementById('mbtn'),d=document.getElementById('drawer'),k=document.getElementById('mback'),r=document.documentElement;
 function set(o){r.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');if(o){d.removeAttribute('inert')}else d.setAttribute('inert','')}
 b.onclick=()=>set(!r.classList.contains('open'));k.onclick=()=>set(false);
