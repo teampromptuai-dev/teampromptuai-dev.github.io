@@ -135,6 +135,29 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
 .pill{margin:0 0 12px;padding:16px 18px;text-align:center;border-radius:16px;border:1px solid rgba(233,196,106,.3);background:rgba(255,255,255,.04)}.pill b{display:block;font-family:Cinzel,serif;letter-spacing:.14em;color:#ffe7a8;font-size:15px}.pill u{display:block;text-decoration:none;font-family:Cinzel,serif;font-size:12px;letter-spacing:.3em;color:rgba(255,231,168,.7);margin-bottom:4px}.pill small{display:block;color:var(--ink);font-size:13.5px;margin-top:6px;line-height:1.5}
 .mini{display:flex;justify-content:center;gap:18px;margin-top:28px}
 .mini a{color:var(--mute);font-size:12px;text-decoration:none;letter-spacing:.08em}
+
+/* calma: menos negro, menos dorado, un solo color de acento */
+.veil{background:radial-gradient(90% 55% at 50% 0%,rgba(150,170,210,.16),transparent 70%),radial-gradient(80% 50% at 50% 100%,rgba(120,140,180,.10),transparent 70%)!important}
+.btn{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.16)!important;box-shadow:none!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn::before{display:none!important}
+.btn:hover{border-color:rgba(255,255,255,.4)!important;box-shadow:none!important}
+.btn img,.btn .ic{box-shadow:none!important}
+.badge{background:transparent!important;border:1px solid rgba(255,255,255,.35)!important;color:#fff!important}
+h2{background:none!important;color:rgba(244,239,228,.9)!important;-webkit-text-fill-color:currentColor;font-weight:500}
+h2::before,h2::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent)!important}
+.pagehead b,.door b,.pill b{color:#f4efe4!important;text-shadow:none!important}
+.lead span{color:rgba(244,239,228,.7)!important}
+.door,.pill{border-color:rgba(255,255,255,.16)!important;box-shadow:none!important}
+.door .cap{background:linear-gradient(180deg,transparent,rgba(10,14,26,.72) 60%)!important}
+.door em{border-bottom-color:rgba(255,255,255,.6)!important}
+.mbtn{border-color:rgba(255,255,255,.35)!important}.mbtn span,.mbtn span::before,.mbtn span::after{background:#fff}
+.open .mbtn span{background:transparent}
+.drawer{background:rgba(16,20,34,.86)!important;border-right:1px solid rgba(255,255,255,.12)!important}
+.drawer a{background:none!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.08)!important;border-radius:0!important;margin:0!important;padding:13px 6px!important}
+.drawer a i{display:none}
+.drawer .grp{color:rgba(244,239,228,.55)!important;font-size:11.5px!important;margin-top:22px!important}
+.back{color:rgba(244,239,228,.8)!important}
+.feature{border-color:rgba(255,255,255,.16)!important;box-shadow:none!important}
 </style>
 </head>
 <body>
@@ -166,13 +189,13 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
 </nav>
 <main class="wrap"><a class="back" href="/preview/">← HOME</a><div class="pagehead"><b>VIRTUAL WORLDS</b><small>AI Security · Cloud · AI Business Tools</small></div>
  <h2 id="security">AI SECURITY</h2>
- <a class="btn teal" href="/preview/security/"><img src="/img/jexpro.webp" alt="" width="56" height="56"><span class="t"><b>🛡️ AI Security</b><small>JEX Engine · ScreenVeil</small></span></a>
+ <a class="btn teal" href="/preview/security/"><img src="/img/jexpro.webp" alt="" width="56" height="56"><span class="t"><b>AI Security</b><small>JEX Engine · ScreenVeil</small></span></a>
  <div class="ma"></div>
  <h2 id="cloud">PROMPTU CLOUD</h2>
- <a class="btn gold" href="/cloud/"><img src="/img/cloud.webp" alt="" width="56" height="56" style="background:#000"><span class="t"><span class="badge">★ COMING 2027</span><b>☁️ PROMPTU Cloud</b><small>Secure cloud for AI creators</small><small>Join the waitlist</small></span></a>
+ <a class="btn gold" href="/cloud/"><img src="/img/cloud.webp" alt="" width="56" height="56" style="background:#000"><span class="t"><span class="badge">★ COMING 2027</span><b>PROMPTU Cloud</b><small>Secure cloud for AI creators</small><small>Join the waitlist</small></span></a>
  <div class="ma"></div>
  <h2 id="business">AI BUSINESS TOOLS</h2>
- <a class="btn gold" href="https://promptuai.gumroad.com/l/scgnzx"><img src="/img/aba.webp" alt="" width="56" height="56"><span class="t"><b>💼 Autonomous Business Architect</b></span></a>
+ <a class="btn gold" href="https://promptuai.gumroad.com/l/scgnzx"><img src="/img/aba.webp" alt="" width="56" height="56"><span class="t"><b>Autonomous Business Architect</b></span></a>
 <footer>AI-generated Products &amp; Services<br>PROMPTU AI STUDIOS™ · © 2026<br>All rights reserved<div class="mini"><a href="/preview/about/">About</a><a href="mailto:team.promptuai@gmail.com">Contact</a><a href="/legal/">Terms · Privacy · Refunds</a></div></footer></main><script>
 (()=>{const b=document.getElementById('mbtn'),d=document.getElementById('drawer'),k=document.getElementById('mback'),r=document.documentElement;
 function set(o){r.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');if(o){d.removeAttribute('inert')}else d.setAttribute('inert','')}
