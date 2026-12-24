@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" class="lt">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6L5pkAHhOH6GS1A9XhEg1Kvgb8A2JjZ/SkT816WDsDA=' 'sha256-FbByyQD5nMhoSfqT+VENmK/qHLdROqiss60GmdmOAGY=' https://tally.so; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tally.so; media-src 'self'; font-src 'self'; connect-src 'self' https://tally.so; frame-src https://tally.so; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6L5pkAHhOH6GS1A9XhEg1Kvgb8A2JjZ/SkT816WDsDA=' 'sha256-FbByyQD5nMhoSfqT+VENmK/qHLdROqiss60GmdmOAGY=' https://tally.so https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tally.so; media-src 'self'; font-src 'self'; connect-src 'self' https://tally.so https://cloudflareinsights.com; frame-src https://tally.so; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -255,5 +255,6 @@ setTimeout(()=>{document.querySelectorAll('iframe[data-tally-src]:not([src])').f
 </script>
 <script src="../fx.js" defer></script>
 <script src="/bgm.js?v=8" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3ba6d7d420644875a3208c93a013c916"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

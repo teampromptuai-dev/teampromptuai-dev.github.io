@@ -1,6 +1,7 @@
 <!DOCTYPE html><html lang="en" class="lt"><head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-77M8cmKAsiRQFfzdGDEyw0C2gNrpUKty6flST2nhxWw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-77M8cmKAsiRQFfzdGDEyw0C2gNrpUKty6flST2nhxWw=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Listen &amp; Buy · Escucha y Compra · PROMPTU AI STUDIOS</title>
 <meta name="description" content="Listen free to 82 original songs by PROMPTU AI STUDIOS and buy the ones you like. Escucha gratis 82 canciones originales.">
@@ -346,4 +347,5 @@ document.querySelectorAll('.tr .pl').forEach(b=>b.addEventListener('click',()=>{
 au.addEventListener('timeupdate',()=>{if(cur&&au.duration)cur.querySelector('.bar s').style.width=(au.currentTime/au.duration*100)+'%'});
 au.addEventListener('ended',()=>{const n=cur&&cur.nextElementSibling;stop();if(n)n.querySelector('.pl').click()});
 </script><script src="../fx.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3ba6d7d420644875a3208c93a013c916"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
