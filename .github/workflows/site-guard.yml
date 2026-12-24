@@ -1,0 +1,14 @@
+name: PROMPTU Site Guard
+on:
+  push:
+  schedule:
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .guard/site_guard.py
