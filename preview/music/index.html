@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Music · PROMPTU AI STUDIOS</title>
+<meta name="description" content="Music · Films · Virtual Worlds. Original AI music, music videos and film chapters, AI security and AI business tools.">
+<meta property="og:title" content="PROMPTU AI STUDIOS">
+<meta property="og:description" content="Music · Films · Virtual Worlds. Original AI music, music videos and film chapters, AI security and AI business tools.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PROMPTU AI STUDIOS">
+<meta property="og:url" content="https://teampromptuai-dev.github.io/">
+<meta property="og:image" content="https://teampromptuai-dev.github.io/img/og-v3.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PROMPTU AI STUDIOS">
+<meta name="twitter:description" content="Music · Films · Virtual Worlds. Original AI music, music videos and film chapters, AI security and AI business tools.">
+<meta name="twitter:image" content="https://teampromptuai-dev.github.io/img/og-v3.jpg">
+<meta name="theme-color" content="#070a14">
+<link rel="icon" href="/img/icon.png">
+<link rel="preload" as="image" href="/img/banner.webp">
+<style>
+@font-face{font-family:Cinzel;src:url(/cinzel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Mont;src:url(/mont.woff2) format("woff2");font-display:swap}
+:root{--gold:#e9c46a;--gold2:#b98a2e;--ink:#f4efe4;--mute:#c9c2b4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#05070e;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:Mont,system-ui,sans-serif;color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* cielo de Orión en movimiento */
+.sky{position:fixed;inset:0;z-index:-3;overflow:hidden;background:#03050b}
+.cam{position:absolute;left:0;top:0;width:100%;height:100%;background:url(/img/orion-sky.webp) 0 0/100% 100% no-repeat;
+ transform-origin:0 0;will-change:transform,filter;transition:transform 2.1s cubic-bezier(.45,.05,.35,1),filter .6s ease}
+#tw{position:fixed;inset:0;z-index:-2;width:100%;height:100%;pointer-events:none}
+.veil{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(60% 40% at 15% 20%,rgba(64,110,255,.16),transparent 70%),
+ radial-gradient(55% 35% at 90% 45%,rgba(170,70,255,.14),transparent 70%),
+ radial-gradient(60% 40% at 50% 100%,rgba(255,150,40,.16),transparent 70%),
+ linear-gradient(180deg,rgba(3,5,11,.05),rgba(3,5,11,.30) 45%,rgba(3,5,11,.50))}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+.banner{position:relative;margin:0 -16px;aspect-ratio:1672/941;background:url(/img/banner.webp) center/cover;
+ -webkit-mask-image:linear-gradient(180deg,#000 72%,transparent);mask-image:linear-gradient(180deg,#000 72%,transparent)}
+.tag b{display:block;font-weight:600}
+.tag{text-align:center;font-size:min(17px,3.9vw);font-weight:600;line-height:1.4;color:#fff;margin:-4px 6px 20px;text-shadow:0 2px 4px rgba(0,0,0,.95),0 0 18px rgba(0,0,0,.85),0 0 30px rgba(233,196,106,.35)}
+.tag span{display:block;text-align:center;margin:8px auto 0;font-family:Cinzel,serif;font-size:min(15px,3.6vw);letter-spacing:.02em;color:#ffe7a8}
+.socials{display:flex;justify-content:center;gap:14px;margin-bottom:22px}
+.socials a{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;
+ background:rgba(255,255,255,.1);border:1px solid rgba(233,196,106,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+ transition:transform .2s,box-shadow .2s}
+.socials a:hover{transform:translateY(-2px);box-shadow:0 0 18px rgba(233,196,106,.5)}
+.socials svg{width:24px;height:24px;fill:#fff}
+h2{font-family:Cinzel,serif;font-size:13px;letter-spacing:.22em;text-align:center;margin:26px 0 12px;
+ background:linear-gradient(90deg,#fff3c4,var(--gold),#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent;
+ display:flex;align-items:center;gap:10px}
+h2::before,h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(233,196,106,.7),transparent)}
+.btn{position:relative;display:flex;align-items:center;gap:12px;min-height:72px;padding:8px 14px 8px 8px;margin-bottom:12px;
+ border-radius:18px;text-decoration:none;color:#fff;overflow:hidden;
+ background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.05));
+ border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+ box-shadow:0 8px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--tint,transparent);opacity:.55;z-index:-1}
+.btn:hover{transform:translateY(-2px);border-color:rgba(233,196,106,.8);box-shadow:0 10px 32px rgba(0,0,0,.4),0 0 22px rgba(233,196,106,.28)}
+.btn img,.btn .ic{width:56px;height:56px;border-radius:12px;flex:none;object-fit:cover;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.btn .ic{display:grid;place-items:center;background:#1db954}
+.btn .ic svg{width:34px;height:34px;fill:#000}
+.btn .t{flex:1;font-size:14px;line-height:1.3;text-align:center;padding-right:10px}
+.btn .t b{display:block;font-weight:600;font-size:14.5px}
+.btn .t small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.amber{--tint:linear-gradient(120deg,rgba(255,160,40,.35),transparent 70%)}
+.violet{--tint:linear-gradient(120deg,rgba(130,80,255,.38),transparent 70%)}
+.green{--tint:linear-gradient(120deg,rgba(29,185,84,.32),transparent 70%)}
+.coral{--tint:linear-gradient(120deg,rgba(255,90,90,.32),transparent 70%)}
+.teal{--tint:linear-gradient(120deg,rgba(30,200,220,.3),transparent 70%)}
+.blue{--tint:linear-gradient(120deg,rgba(60,120,255,.34),transparent 70%)}
+.division{text-align:center;margin:44px 0 6px}
+.division b{display:block;font-family:Cinzel,serif;font-size:24px;letter-spacing:.18em;color:#ffe7a8;text-shadow:0 0 18px rgba(233,196,106,.35)}
+.division small{display:block;color:var(--mute);font-size:12px;letter-spacing:.06em;margin-top:4px}
+.division small+small{margin-top:2px}
+.red{--tint:linear-gradient(120deg,rgba(255,40,40,.34),transparent 70%)}
+.gold{--tint:linear-gradient(120deg,rgba(233,196,106,.32),transparent 70%)}
+.feature{display:block;margin-bottom:12px;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;
+ border:1px solid rgba(233,196,106,.5);background:rgba(255,255,255,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+ box-shadow:0 10px 34px rgba(0,0,0,.4);transition:transform .2s}
+.feature:hover{transform:translateY(-2px)}
+.feature img{display:block;width:100%;height:auto}
+.feature p{padding:12px 14px;text-align:center;font-size:14px}
+.feature p b{font-weight:600}
+.feature p small{display:block;color:var(--mute);font-size:12px;margin-top:3px}
+.badge{display:inline-block;font-size:10.5px;letter-spacing:.12em;padding:2px 8px;border-radius:20px;margin-bottom:4px;
+ background:rgba(233,196,106,.2);border:1px solid rgba(233,196,106,.6);color:#ffe7a8}
+footer{text-align:center;margin-top:30px;font-size:12px;color:var(--mute);line-height:1.7}
+footer img{width:44px;height:44px;border-radius:50%;display:block;margin:0 auto 8px;opacity:.9}
+@media (min-width:700px){.wrap{max-width:600px}.banner{margin:0;border-radius:0 0 24px 24px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* sin palabras sueltas al final de los párrafos */
+p,li,small,.lead,.edge,.intro,.note,.tag,.tag b,.tag span{text-wrap:pretty}
+h1,h2,h3,.division b,.division small,.btn .t b,.btn .t small,.feature p,.by{text-wrap:balance}
+
+html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
+.mbtn{position:fixed;top:calc(12px + env(safe-area-inset-top));left:12px;z-index:60;width:48px;height:48px;border-radius:50%;cursor:pointer;display:grid;place-items:center;border:1px solid rgba(233,196,106,.6);background:rgba(8,10,20,.55);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 6px 22px rgba(0,0,0,.45)}
+.mbtn span,.mbtn span::before,.mbtn span::after{display:block;width:20px;height:2px;border-radius:2px;background:#ffe7a8;transition:transform .3s;content:""}
+.mbtn span{position:relative}.mbtn span::before{position:absolute;top:-6px}.mbtn span::after{position:absolute;top:6px}
+.open .mbtn span{background:transparent}.open .mbtn span::before{transform:translateY(6px) rotate(45deg)}.open .mbtn span::after{transform:translateY(-6px) rotate(-45deg)}
+.mback{position:fixed;inset:0;z-index:50;background:rgba(2,3,8,.55);opacity:0;pointer-events:none;transition:opacity .3s}.open .mback{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;left:0;bottom:0;z-index:55;width:min(82vw,330px);padding:calc(76px + env(safe-area-inset-top)) 18px 24px;overflow-y:auto;background:rgba(10,12,24,.82);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border-right:1px solid rgba(233,196,106,.35);box-shadow:12px 0 40px rgba(0,0,0,.5);transform:translateX(-105%);transition:transform .35s cubic-bezier(.3,.7,.2,1)}
+.open .drawer{transform:none}.open{overflow:hidden}
+.drawer .grp{font-family:Cinzel,serif;font-size:13px;letter-spacing:.2em;color:#ffe7a8;margin:18px 6px 8px}
+.drawer .grp:first-of-type{margin-top:0}
+.drawer a{display:flex;align-items:center;gap:12px;padding:11px 12px;margin-bottom:6px;border-radius:12px;color:#fff;text-decoration:none;font-size:15px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05)}
+.drawer a:hover,.drawer a:focus-visible{border-color:rgba(233,196,106,.7);background:rgba(233,196,106,.1);outline:none}
+.drawer a i{font-style:normal;width:24px;text-align:center}
+.drawer .foot{margin-top:18px;text-align:center;font-size:12px;color:var(--mute)}
+/* minimalismo: espacio (ma) */
+.ma{height:56px}
+.lead{text-align:center;font-size:15px;line-height:1.6;color:var(--ink);margin:18px auto 0;max-width:420px}
+.lead span{display:block;font-family:Cinzel,serif;color:#ffe7a8;font-size:12.5px;letter-spacing:.16em;margin-top:8px}
+.cta{display:block;margin:34px auto 0;max-width:340px;text-align:center;padding:16px 20px;border-radius:40px;text-decoration:none;color:#1a1306;font-weight:600;font-size:15.5px;background:linear-gradient(135deg,#ffe7a8,#e9c46a 55%,#b98a2e);box-shadow:0 10px 30px rgba(233,196,106,.25)}
+.cta small{display:block;font-weight:500;font-size:12px;opacity:.8;margin-top:2px}
+.door{display:block;position:relative;margin:0 0 40px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;border:1px solid rgba(233,196,106,.45);box-shadow:0 14px 40px rgba(0,0,0,.45);transition:transform .25s}
+.door:hover{transform:translateY(-3px)}
+.door img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.door .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;text-align:center;background:linear-gradient(180deg,transparent,rgba(3,5,11,.88) 55%)}
+.door b{display:block;font-family:Cinzel,serif;font-size:24px;letter-spacing:.2em;color:#ffe7a8}
+.door small{display:block;color:var(--mute);font-size:12.5px;margin-top:4px}
+.door em{display:inline-block;font-style:normal;font-size:12px;letter-spacing:.14em;margin-top:10px;color:#fff;border-bottom:1px solid rgba(233,196,106,.7);padding-bottom:2px}
+.back{display:inline-block;margin:84px 0 0;color:#ffe7a8;text-decoration:none;font-size:13px;letter-spacing:.12em}
+.pagehead{text-align:center;margin:18px 0 26px}
+.pagehead b{display:block;font-family:Cinzel,serif;font-size:30px;letter-spacing:.2em;color:#ffe7a8}
+.pagehead small{display:block;color:var(--mute);font-size:12.5px;margin-top:6px}
+.mini{display:flex;justify-content:center;gap:18px;margin-top:28px}
+.mini a{color:var(--mute);font-size:12px;text-decoration:none;letter-spacing:.08em}
+</style>
+</head>
+<body>
+
+<div class="sky" aria-hidden="true"><div class="cam" id="cam"></div></div><canvas id="tw" aria-hidden="true"></canvas><div class="veil"></div>
+<button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+<div class="mback" id="mback"></div>
+<nav class="drawer" id="drawer" aria-label="Site menu" inert>
+ <a href="/preview/"><i>⌂</i>Home</a>
+ <div class="grp">MUSIC</div>
+ <a href="/listen/"><i>🎧</i>Listen free + buy</a>
+ <a href="/preview/music/#auren"><i>🔥</i>AUREN WORLD</a>
+ <a href="/preview/music/#orion"><i>✦</i>Signal From Orion</a>
+ <a href="/preview/music/#espanol"><i>🎶</i>En Español</a>
+ <a href="/preview/music/#collection"><i>💿</i>The Collection</a>
+ <div class="grp">FILMS</div>
+ <a href="/preview/films/"><i>▶️</i>Watch our films</a>
+ <div class="grp">VIRTUAL WORLDS</div>
+ <a href="/preview/worlds/#security"><i>🛡️</i>AI Security</a>
+ <a href="/cloud/"><i>☁️</i>PROMPTU Cloud</a>
+ <a href="/preview/worlds/#business"><i>💼</i>AI Business Tools</a>
+ <div class="grp">MORE</div>
+ <a href="mailto:team.promptuai@gmail.com"><i>✉️</i>Contact</a>
+ <a href="/legal/"><i>📄</i>Terms · Privacy · Refunds</a>
+ <p class="foot">PROMPTU AI STUDIOS™</p>
+</nav>
+<main class="wrap"><a class="back" href="/preview/">← HOME</a><div class="pagehead"><b>MUSIC</b><small>Songs · Singles · Albums · Collections</small></div>
+
+ <a class="feature" href="/listen/">
+  <img src="/img/kael-lyra.webp" alt="Kael and Lyra, the voices of AUREN" width="1000" height="600" loading="lazy">
+  <p><b>🎧 Listen free + buy · 82 songs</b><small>Press play, then tap “Buy”. Best with headphones.</small></p>
+ </a>
+
+ <h2 id="auren">AUREN WORLD</h2>
+ <a class="btn amber" href="https://promptuai.gumroad.com/l/pptonp/AUREN20"><img src="/img/auren.webp" alt="" width="56" height="56"><span class="t"><b>🛒 Buy AUREN WORLD</b><small>Early birds get it first · Out Dec 27</small></span></a>
+ <a class="btn green" href="https://distrokid.com/hyperfollow/kaelarvon/auren-world"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.7.7 0 0 1-1 .3c-2.8-1.7-6.4-2.1-10.6-1.2a.7.7 0 1 1-.3-1.4c4.6-1 8.5-.6 11.7 1.3.3.2.4.7.2 1zm1.5-3.3a.9.9 0 0 1-1.3.3c-3.2-2-8.2-2.6-12-1.4a.9.9 0 1 1-.5-1.8c4.4-1.3 9.8-.7 13.5 1.6.4.3.5.8.3 1.3zm.1-3.4C15.3 8.3 8.9 8.1 5.2 9.2a1.1 1.1 0 1 1-.6-2.1c4.2-1.3 11.3-1 15.7 1.6a1.1 1.1 0 0 1-1.2 1.9z"/></svg></span><span class="t"><b>Pre-save on Spotify</b><small>AUREN WORLD · Jan 8</small></span></a>
+
+ <h2 id="orion">SIGNAL FROM ORION</h2>
+ <a class="btn violet" href="https://promptuai.gumroad.com/l/signal-from-orion/ORION20"><img src="/img/signal.webp" alt="" width="56" height="56"><span class="t"><b>🛒 Buy Signal From Orion</b><small>Album 20% off or track by track</small></span></a>
+ <a class="btn green" href="https://distrokid.com/hyperfollow/kaelarvon/signal-from-orion"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.7.7 0 0 1-1 .3c-2.8-1.7-6.4-2.1-10.6-1.2a.7.7 0 1 1-.3-1.4c4.6-1 8.5-.6 11.7 1.3.3.2.4.7.2 1zm1.5-3.3a.9.9 0 0 1-1.3.3c-3.2-2-8.2-2.6-12-1.4a.9.9 0 1 1-.5-1.8c4.4-1.3 9.8-.7 13.5 1.6.4.3.5.8.3 1.3zm.1-3.4C15.3 8.3 8.9 8.1 5.2 9.2a1.1 1.1 0 1 1-.6-2.1c4.2-1.3 11.3-1 15.7 1.6a1.1 1.1 0 0 1-1.2 1.9z"/></svg></span><span class="t"><b>Pre-save on Spotify</b><small>Signal From Orion · Jan 1</small></span></a>
+
+ <h2 id="espanol">EN ESPAÑOL</h2>
+ <a class="btn coral" href="https://promptuai.gumroad.com/l/con-sabor-a-manana/MANANA20"><img src="/img/manana.webp" alt="" width="56" height="56"><span class="t"><b>🛒 Con Sabor a Mañana</b><small>Album 20% off or track by track</small></span></a>
+ <a class="btn amber" href="https://promptuai.gumroad.com/l/que-no-pare-la-fiesta/FIESTA20"><img src="/img/fiesta.webp" alt="" width="56" height="56"><span class="t"><b>🛒 Que No Pare la Fiesta</b><small>Album 20% off or track by track</small></span></a>
+
+ <h2 id="collection">THE COLLECTION</h2>
+ <a class="feature" href="https://promptuai.gumroad.com/l/opgwbz/COLLECTION3PLUS1">
+  <img src="/img/collection.webp" alt="PROMPTU Collection, 4 albums" width="800" height="342" loading="lazy">
+  <p><span class="badge">BEST VALUE</span><b style="display:block">💿 Full Collection<br>4 albums · 82 songs</b><small>20% off</small></p>
+ </a>
+
+ <footer>AI-generated Products &amp; Services<br>PROMPTU AI STUDIOS™ · © 2026<br>All rights reserved<div class="mini"><a href="mailto:team.promptuai@gmail.com">Contact</a><a href="/legal/">Terms · Privacy · Refunds</a></div></footer></main><script>
+(()=>{const b=document.getElementById('mbtn'),d=document.getElementById('drawer'),k=document.getElementById('mback'),r=document.documentElement;
+function set(o){r.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');if(o){d.removeAttribute('inert')}else d.setAttribute('inert','')}
+b.onclick=()=>set(!r.classList.contains('open'));k.onclick=()=>set(false);
+d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
+</script>
+
+<script>
+(()=>{
+const cam=document.getElementById('cam'),IW=4736,IH=3552;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// puntos de la imagen: [x, y, zoom, enfoque(blur px)]
+const shots=[[2368,1776,1.0,0],[2262,1954,2.8,5],[2635,1646,2.2,0],[2454,1417,2.0,0],[1094,1300,2.4,4],[3591,1089,2.0,0],[3423,2443,2.4,3],[827,2951,2.4,0],[2300,1800,1.3,0]];
+let i=0;
+function place(sh,instant){
+ const w=innerWidth,h=innerHeight,k=Math.max(w/IW,h/IH),dw=IW*k,dh=IH*k,s=sh[2];
+ cam.style.width=dw+'px';cam.style.height=dh+'px';
+ let tx=w/2-sh[0]*k*s,ty=h/2-sh[1]*k*s;
+ tx=Math.min(0,Math.max(w-dw*s,tx));ty=Math.min(0,Math.max(h-dh*s,ty));
+ if(instant)cam.style.transition='none';
+ cam.style.transform=`translate3d(${tx}px,${ty}px,0) scale(${s})`;
+ if(instant){cam.offsetHeight;cam.style.transition='';}
+}
+function focus(sh){ // enfoque de telescopio: desenfocado al llegar y luego nítido
+ if(!sh[3])return; cam.style.filter=`blur(${sh[3]}px)`; setTimeout(()=>cam.style.filter='blur(0)',1300);
+}
+place(shots[0],true);
+if(!reduce){
+ setInterval(()=>{ if(document.hidden)return; i=(i+1)%shots.length; place(shots[i]); focus(shots[i]); },2200);
+ addEventListener('resize',()=>place(shots[i],true));
+}
+})();
+</script>
+<script src="/fx.js" defer></script>
+<script src="/bgm.js?v=8" defer></script>
+</body>
+</html>
