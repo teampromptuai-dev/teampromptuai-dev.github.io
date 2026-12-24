@@ -167,7 +167,7 @@ h2::before,h2::after{background:linear-gradient(90deg,transparent,rgba(255,255,2
 .feature{border-color:rgba(255,255,255,.16)!important;box-shadow:none!important}
 
 html,body{background:#f3efe7!important}
-.herosky{position:absolute;top:0;left:0;right:0;height:calc(min(100vw,600px)*941/1672 + 6px);overflow:hidden;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}.herosky .sky{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:0!important}.herosky #tw{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:1!important}.wrap{position:relative;z-index:2}.banner{mix-blend-mode:screen}
+.herosky{position:absolute;top:0;left:0;right:0;height:calc(min(100vw,600px)*941/1672 + 6px);overflow:hidden;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}.herosky .sky{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:0!important}.herosky #tw{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:1!important}.wrap{position:relative;z-index:2}.banner{background-image:url(/img/banner-float.webp)!important}.herosky .sky,.herosky #tw{display:none!important}.neb{position:absolute;inset:-12%;background:#03050b url(/img/orion-sky.webp) 47% 54%/340% auto no-repeat;animation:nebdrift 38s ease-in-out infinite alternate;will-change:transform,background-position}@keyframes nebdrift{0%{background-position:49% 56%;transform:scale(1) rotate(0deg)}50%{background-position:53% 58%;transform:scale(1.08) rotate(1.2deg)}100%{background-position:56% 55%;transform:scale(1.15) rotate(-.8deg)}}@media (prefers-reduced-motion:reduce){.neb{animation:none}}
 :root{--ink:#2b2722;--mute:#6f675c}
 body,.wrap{color:#2b2722}
 
@@ -202,7 +202,7 @@ footer,footer *{color:#6f675c}
 <body>
 <div class="herosky">
 <div class="sky" aria-hidden="true"><div class="cam" id="cam"></div></div><canvas id="tw" aria-hidden="true"></canvas>
-</div><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+<div class="neb"></div></div><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
 <div class="mback" id="mback"></div>
 <nav class="drawer" id="drawer" aria-label="Site menu" inert>
  <a href="/preview-light/"><i>⌂</i>Home</a>
@@ -231,9 +231,9 @@ footer,footer *{color:#6f675c}
  <p class="lead">Original AI Music, AI Films &amp; AI SaaS+Tools.<span>Home of Kael Arvon &amp; Lyra Velen</span></p>
  <a class="cta" href="/listen/">Listen free + buy<small>82 songs · Albums 20% off</small></a>
  <div class="ma"></div>
- <a class="door" href="/preview-light/music/"><img src="/img/kael-lyra.webp" alt="Kael Arvon and Lyra Velen" width="1000" height="600"><span class="cap"><u>01</u><b>MUSIC</b><small>4 albums · 82 songs · The Collection</small><em>ENTER</em></span></a>
- <a class="door" href="/preview-light/films/"><img src="/img/door-films.webp" alt="A village climbing stone steps with torches at dusk" width="1000" height="600" loading="lazy"><span class="cap"><u>02</u><b>FILMS</b><small>Music videos · AUREN chapters</small><em>ENTER</em></span></a>
- <a class="door" href="/preview-light/worlds/"><img src="/img/door-worlds.webp" alt="PROMPTU Cloud shield" width="1000" height="600" loading="lazy"><span class="cap"><u>03</u><b>VIRTUAL WORLDS</b><small>JEX Engine · ScreenVeil · Cloud · AI Business Tools</small><em>ENTER</em></span></a>
+ <a class="door" href="/preview-light/music/"><img src="/img/kael-lyra.webp" alt="Kael Arvon and Lyra Velen" width="1000" height="600"><span class="cap"><b>MUSIC</b><small>4 albums · 82 songs · The Collection</small><em>ENTER</em></span></a>
+ <a class="door" href="/preview-light/films/"><img src="/img/door-films.webp" alt="A village climbing stone steps with torches at dusk" width="1000" height="600" loading="lazy"><span class="cap"><b>FILMS</b><small>Music videos · AUREN chapters</small><em>ENTER</em></span></a>
+ <a class="door" href="/preview-light/worlds/"><img src="/img/door-worlds.webp" alt="PROMPTU Cloud shield" width="1000" height="600" loading="lazy"><span class="cap"><b>VIRTUAL WORLDS</b><small>JEX Engine · ScreenVeil · Cloud<br>AI Business Tools</small><em>ENTER</em></span></a>
   <div class="ma"></div>
  <h2>NOW SHOWING</h2>
  <div class="rec">
@@ -295,7 +295,7 @@ if(!reduce){
 }
 })();
 </script>
-<script src="/fx.js" defer></script>
+
 <script src="/bgm.js?v=8" defer></script>
 </body>
 </html>

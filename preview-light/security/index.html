@@ -167,7 +167,7 @@ h2::before,h2::after{background:linear-gradient(90deg,transparent,rgba(255,255,2
 .feature{border-color:rgba(255,255,255,.16)!important;box-shadow:none!important}
 
 html,body{background:#f3efe7!important}
-.herosky{position:absolute;top:0;left:0;right:0;height:calc(min(100vw,600px)*941/1672 + 6px);overflow:hidden;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}.herosky .sky{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:0!important}.herosky #tw{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:1!important}.wrap{position:relative;z-index:2}.banner{mix-blend-mode:screen}
+.herosky{position:absolute;top:0;left:0;right:0;height:calc(min(100vw,600px)*941/1672 + 6px);overflow:hidden;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}.herosky .sky{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:0!important}.herosky #tw{position:absolute!important;inset:auto!important;top:0;left:0;width:100%;height:100vh;z-index:1!important}.wrap{position:relative;z-index:2}.banner{background-image:url(/img/banner-float.webp)!important}.herosky .sky,.herosky #tw{display:none!important}.neb{position:absolute;inset:-12%;background:#03050b url(/img/orion-sky.webp) 47% 54%/340% auto no-repeat;animation:nebdrift 38s ease-in-out infinite alternate;will-change:transform,background-position}@keyframes nebdrift{0%{background-position:49% 56%;transform:scale(1) rotate(0deg)}50%{background-position:53% 58%;transform:scale(1.08) rotate(1.2deg)}100%{background-position:56% 55%;transform:scale(1.15) rotate(-.8deg)}}@media (prefers-reduced-motion:reduce){.neb{animation:none}}
 :root{--ink:#2b2722;--mute:#6f675c}
 body,.wrap{color:#2b2722}
 
@@ -202,7 +202,7 @@ footer,footer *{color:#6f675c}
 <body>
 <div class="herosky">
 <div class="sky" aria-hidden="true"><div class="cam" id="cam"></div></div><canvas id="tw" aria-hidden="true"></canvas>
-</div><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+<div class="neb"></div></div><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
 <div class="mback" id="mback"></div>
 <nav class="drawer" id="drawer" aria-label="Site menu" inert>
  <a href="/preview-light/"><i>⌂</i>Home</a>
@@ -274,7 +274,7 @@ if(!reduce){
 }
 })();
 </script>
-<script src="/fx.js" defer></script>
+
 <script src="/bgm.js?v=8" defer></script>
 </body>
 </html>
