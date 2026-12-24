@@ -62,6 +62,7 @@
   var EV = ['pointerdown','touchstart','touchend','click','keydown','scroll','wheel'];
   function first(e){
     if (btn.contains(e.target)) return;
+    if (e.target && e.target.closest && e.target.closest('video,#now')) return;
     if (!off && !(playing && !au.paused)) start();
     if (!au.paused) EV.forEach(function(n){ removeEventListener(n, first, true); });
   }
@@ -72,4 +73,8 @@
     if (!playing) return;
     if (document.hidden) au.pause(); else au.play().catch(function(){});
   });
+  // Si la persona reproduce un video de la página, la música de fondo se apaga
+  document.addEventListener('play', function(e){
+    if (e.target !== au && e.target.tagName === 'VIDEO' && playing) stop();
+  }, true);
 })();
