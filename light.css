@@ -1,0 +1,41 @@
+/* PROMPTU · tema claro (crema) para Listen, Cloud y Legal */
+html.lt,html.lt body{background:#f3efe7!important;color:#2b2722}
+html.lt{--bg:#f3efe7;--card:#fff;--line:rgba(0,0,0,.1);--ink:#2b2722;--mut:#6f675c;--mute:#6f675c;--gold:#c9a24e;--gold2:#8a6a2a}
+.lt #bgi,.lt .sky,.lt #tw,.lt .veil{display:none!important}
+.lt h1,.lt h2,.lt h3{background:none!important;-webkit-text-fill-color:currentColor!important;color:#2b2722!important;text-shadow:none!important}
+.lt h2::before,.lt h2::after{background:linear-gradient(90deg,transparent,rgba(0,0,0,.18),transparent)!important}
+.lt p,.lt li{color:#3a352f}
+.lt a{color:#8a6a2a}
+.lt footer,.lt footer p{color:#6f675c!important;text-shadow:none!important}.lt footer a{color:#2b2722!important}
+.lt .top a{color:#2b2722!important;border-color:rgba(0,0,0,.18)!important;background:#fff}
+/* Listen */
+.lt .lead,.lt .hd p{color:#4a443c!important;text-shadow:none!important}
+.lt .hd,.lt .tr,.lt .how li{background:#fff!important;border-color:rgba(0,0,0,.09)!important;color:#2b2722}
+.lt .tr.on{border-color:#2b2722!important}
+.lt nav{background:rgba(243,239,231,.94)!important;border-bottom:1px solid rgba(0,0,0,.08)}
+.lt nav a{color:#2b2722!important;background:#fff;border-color:rgba(0,0,0,.1)!important}
+.lt .promo{background:#2b2722!important;color:#f3efe7!important}
+.lt .col{background:#fff!important;color:#2b2722!important;border:1px solid rgba(0,0,0,.1)!important;box-shadow:none!important}
+.lt .big{background:#2b2722!important;color:#f3efe7!important}
+.lt .by{color:#2b2722!important;border-color:#c9a24e!important;background:#fff}
+.lt .bar{background:rgba(0,0,0,.1)!important}
+/* Cloud */
+.lt .card{background:#fff!important;border:1px solid rgba(0,0,0,.08)!important;box-shadow:none!important;color:#2b2722}
+.lt .card p,.lt .intro,.lt .hero .sub,.lt .note,.lt .plan .for,.lt .plan .gb small{color:#5a534a!important}
+.lt .edge{color:#2b2722!important}.lt .motto,.lt .by,.lt .shield .tag,.lt .founders li b,.lt .digest p+p{color:#8a6a2a!important}
+.lt .plan .gb{color:#2b2722!important}.lt .plan li.no{color:#9a9186!important}
+.lt .cta{background:#2b2722!important;color:#f3efe7!important;box-shadow:none!important}
+.lt .pill,.lt .soon,.lt .live{background:transparent!important;border:1px solid rgba(0,0,0,.25)!important;color:#2b2722!important}
+.lt .infra .chip{background:#fff!important;border-color:rgba(0,0,0,.12)!important;color:#2b2722!important}
+.lt .ico{background:#f3efe7!important}
+.lt .pro{border-color:#2b2722!important;box-shadow:none!important}.lt .pro .rec{background:#2b2722!important;color:#f3efe7!important}
+.lt .tm{color:#7a7166!important}
+.lt .step .n{background:#2b2722!important;color:#f3efe7!important}
+/* Legal */
+.lt section{background:#fff!important;border:1px solid rgba(0,0,0,.08)!important;box-shadow:none!important}
+.lt .sub{color:#6f675c!important}
+.lt nav.toc a{color:#2b2722!important;border-color:rgba(0,0,0,.18)!important;background:#fff}
+.lt .box{background:#f7f3ea!important;border-left-color:#c9a24e!important}
+.lt #bgm{background:#fff!important;color:#2b2722!important;border-color:rgba(0,0,0,.15)!important}
+.lt .logo{mix-blend-mode:normal!important;border-radius:28px;box-shadow:0 10px 30px rgba(40,30,10,.18)}
+.lt .ico{background:#2b2722!important;color:#f3efe7!important}.lt .ico svg{stroke:#f3efe7!important}
