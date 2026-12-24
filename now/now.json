@@ -1,8 +1,11 @@
 {
   "updated": "2026-12-23",
   "videos": [
-    {"src": "/now/rs01-entangled.mp4", "poster": "/now/rs01-entangled.jpg", "series": "Real Science · 01", "title": "Entangled", "time": "1:36"},
-    {"src": "/now/rs02-golden-angle.mp4", "poster": "/now/rs02-golden-angle.jpg", "series": "Real Science · 02", "title": "The Golden Angle", "time": "1:34"},
-    {"src": "/now/rs03-riemann.mp4", "poster": "/now/rs03-riemann.jpg", "series": "Real Science · 03", "title": "Riemann", "time": "1:36"}
+    {"src": "/now/fiesta-te-lo-digo-bailando.mp4", "poster": "/now/fiesta-te-lo-digo-bailando.jpg", "series": "QUE NO PARE LA FIESTA", "title": "Te lo digo bailando", "time": "0:15"},
+    {"src": "/now/holidays-magic-on-its-way.mp4", "poster": "/now/holidays-magic-on-its-way.jpg", "series": "Happy Holidays", "title": "The Magic Is on Its Way", "time": "0:14"},
+    {"src": "/now/auren-world-beside-ours.mp4", "poster": "/now/auren-world-beside-ours.jpg", "series": "AUREN WORLD · Jan 8", "title": "A World Beside Ours", "time": "0:24"},
+    {"src": "/now/auren-4-days.mp4", "poster": "/now/auren-4-days.jpg", "series": "AUREN WORLD · 27.12", "title": "The Storm Is Calling", "time": "0:13"},
+    {"src": "/now/orion-merry-christmas.mp4", "poster": "/now/orion-merry-christmas.jpg", "series": "Signal From Orion · Jan 1", "title": "Merry Christmas", "time": "0:24"},
+    {"src": "/now/fiesta-luces-de-la-ciudad.mp4", "poster": "/now/fiesta-luces-de-la-ciudad.jpg", "series": "QUE NO PARE LA FIESTA", "title": "Luces de la ciudad", "time": "0:15"}
   ]
 }
