@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6L5pkAHhOH6GS1A9XhEg1Kvgb8A2JjZ/SkT816WDsDA=' 'sha256-FbByyQD5nMhoSfqT+VENmK/qHLdROqiss60GmdmOAGY=' https://tally.so; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tally.so; media-src 'self'; font-src 'self'; connect-src 'self' https://tally.so; frame-src https://tally.so; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>PROMPTU Cloud · Your creative cloud, protected by ScreenVeil and JEX · Coming 2027</title>
@@ -243,7 +245,7 @@ h1,h2,h3,.division b,.division small,.btn .t b,.btn .t small,.feature p,.by{text
   <p class="tm">Features and plans described here may change before launch. Cloudflare and the Cloudflare logo are trademarks and/or registered trademarks of Cloudflare, Inc. in the United States and other jurisdictions. PROMPTU Cloud is not affiliated with or endorsed by Cloudflare, Inc.</p>
  </footer>
 </main>
-<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script src="https://tally.so/widgets/embed.js" async id="tallyjs"></script><script>document.getElementById('tallyjs').addEventListener('load',function(){if(window.Tally)Tally.loadEmbeds()});</script>
 <script>
 // fallback: load iframes directly if the Tally script is blocked
 setTimeout(()=>{document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(f=>f.src=f.dataset.tallySrc)},2500);
