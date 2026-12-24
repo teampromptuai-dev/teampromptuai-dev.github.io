@@ -106,7 +106,7 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
 .open .mbtn span{background:transparent}.open .mbtn span::before{transform:translateY(6px) rotate(45deg)}.open .mbtn span::after{transform:translateY(-6px) rotate(-45deg)}
 .mback{position:fixed;inset:0;z-index:50;background:rgba(2,3,8,.55);opacity:0;pointer-events:none;transition:opacity .3s}.open .mback{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;left:0;bottom:0;z-index:55;width:min(82vw,330px);padding:calc(76px + env(safe-area-inset-top)) 18px 24px;overflow-y:auto;background:rgba(10,12,24,.82);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border-right:1px solid rgba(233,196,106,.35);box-shadow:12px 0 40px rgba(0,0,0,.5);transform:translateX(-105%);transition:transform .35s cubic-bezier(.3,.7,.2,1)}
-.open .drawer{transform:none}.open{overflow:hidden}
+.drawer{-webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent calc(64px + env(safe-area-inset-top)),#000 calc(88px + env(safe-area-inset-top)));mask-image:linear-gradient(to bottom,transparent 0,transparent calc(64px + env(safe-area-inset-top)),#000 calc(88px + env(safe-area-inset-top)))}.open .drawer{transform:none}.open{overflow:hidden}
 .drawer .grp{font-family:Cinzel,serif;font-size:13px;letter-spacing:.2em;color:#ffe7a8;margin:18px 6px 8px}
 .drawer .grp:first-of-type{margin-top:0}
 .drawer a{display:flex;align-items:center;gap:12px;padding:11px 12px;margin-bottom:6px;border-radius:12px;color:#fff;text-decoration:none;font-size:15px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05)}
@@ -130,6 +130,7 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
 .pagehead{text-align:center;margin:18px 0 26px}
 .pagehead b{display:block;font-family:Cinzel,serif;font-size:30px;letter-spacing:.2em;color:#ffe7a8}
 .pagehead small{display:block;color:var(--mute);font-size:12.5px;margin-top:6px}
+.pill{margin:0 0 12px;padding:16px 18px;text-align:center;border-radius:16px;border:1px solid rgba(233,196,106,.3);background:rgba(255,255,255,.04)}.pill b{display:block;font-family:Cinzel,serif;letter-spacing:.14em;color:#ffe7a8;font-size:15px}.pill small{display:block;color:var(--ink);font-size:13.5px;margin-top:6px;line-height:1.5}
 .mini{display:flex;justify-content:center;gap:18px;margin-top:28px}
 .mini a{color:var(--mute);font-size:12px;text-decoration:none;letter-spacing:.08em}
 </style>
@@ -150,25 +151,27 @@ html{scroll-behavior:smooth}[id]{scroll-margin-top:72px}
  <div class="grp">FILMS</div>
  <a href="/preview/films/"><i>▶️</i>Watch our films</a>
  <div class="grp">VIRTUAL WORLDS</div>
- <a href="/preview/worlds/#security"><i>🛡️</i>AI Security</a>
+ <a href="/preview/security/#jex"><i>🛡️</i>JEX Engine</a>
+ <a href="/preview/security/#screenveil"><i>👁️</i>ScreenVeil</a>
  <a href="/cloud/"><i>☁️</i>PROMPTU Cloud</a>
  <a href="/preview/worlds/#business"><i>💼</i>AI Business Tools</a>
- <div class="grp">MORE</div>
+ <div class="grp">STUDIO</div>
+ <a href="/preview/about/#about"><i>✦</i>About us</a>
+ <a href="/preview/about/#what"><i>🎯</i>What we do</a>
+ <a href="/preview/about/#how"><i>⚙️</i>How we work</a>
  <a href="mailto:team.promptuai@gmail.com"><i>✉️</i>Contact</a>
- <a href="/legal/"><i>📄</i>Terms · Privacy · Refunds</a>
  <p class="foot">PROMPTU AI STUDIOS™</p>
 </nav>
-<main class="wrap"><a class="back" href="/preview/">← HOME</a><div class="pagehead"><b>VIRTUAL WORLDS</b><small>AI Security · AI Business Tools</small><small>AI Products &amp; Services</small></div>
-
+<main class="wrap"><a class="back" href="/preview/">← HOME</a><div class="pagehead"><b>VIRTUAL WORLDS</b><small>AI Security · Cloud · AI Business Tools</small></div>
  <h2 id="security">AI SECURITY</h2>
+ <a class="btn teal" href="/preview/security/"><img src="/img/jexpro.webp" alt="" width="56" height="56"><span class="t"><b>🛡️ AI Security</b><small>JEX Engine · ScreenVeil</small></span></a>
+ <div class="ma"></div>
+ <h2 id="cloud">PROMPTU CLOUD</h2>
  <a class="btn gold" href="/cloud/"><img src="/img/cloud.webp" alt="" width="56" height="56" style="background:#000"><span class="t"><span class="badge">★ COMING 2027</span><b>☁️ PROMPTU Cloud</b><small>Secure cloud for AI creators</small><small>Join the waitlist</small></span></a>
- <a class="btn teal" href="https://promptuai.gumroad.com/l/jex-engine"><img src="/img/jexpro.webp" alt="" width="56" height="56"><span class="t"><b>🛡️ JEX Engine Pro</b><small>Pre-execution firewall for AI agents</small></span></a>
- <a class="btn blue" href="https://promptuai.gumroad.com/l/jex-enterprise"><img src="/img/jexent.webp" alt="" width="56" height="56"><span class="t"><b>🛡️ JEX Engine Enterprise</b><small>AI perimeter and agent firewall</small></span></a>
-
+ <div class="ma"></div>
  <h2 id="business">AI BUSINESS TOOLS</h2>
  <a class="btn gold" href="https://promptuai.gumroad.com/l/scgnzx"><img src="/img/aba.webp" alt="" width="56" height="56"><span class="t"><b>💼 Autonomous Business Architect</b></span></a>
-
- <footer>AI-generated Products &amp; Services<br>PROMPTU AI STUDIOS™ · © 2026<br>All rights reserved<div class="mini"><a href="mailto:team.promptuai@gmail.com">Contact</a><a href="/legal/">Terms · Privacy · Refunds</a></div></footer></main><script>
+<footer>AI-generated Products &amp; Services<br>PROMPTU AI STUDIOS™ · © 2026<br>All rights reserved<div class="mini"><a href="/preview/about/">About</a><a href="mailto:team.promptuai@gmail.com">Contact</a><a href="/legal/">Terms · Privacy · Refunds</a></div></footer></main><script>
 (()=>{const b=document.getElementById('mbtn'),d=document.getElementById('drawer'),k=document.getElementById('mback'),r=document.documentElement;
 function set(o){r.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');if(o){d.removeAttribute('inert')}else d.setAttribute('inert','')}
 b.onclick=()=>set(!r.classList.contains('open'));k.onclick=()=>set(false);
