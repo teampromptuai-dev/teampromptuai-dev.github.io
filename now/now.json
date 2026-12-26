@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "videos": [
+    {"src": "/now/fiesta-luces-de-la-ciudad.mp4", "poster": "/now/fiesta-luces-de-la-ciudad.jpg", "series": "QUE NO PARE LA FIESTA", "title": "Luces de la ciudad", "time": "0:15"},
+    {"src": "/now/auren-2-days.mp4", "poster": "/now/auren-2-days.jpg", "series": "AUREN WORLD · 27.12", "title": "Above the Clouds, Together", "time": "0:13"},
+    {"src": "/now/promptu-navidad-2027.mp4", "poster": "/now/promptu-navidad-2027.jpg", "series": "Kael Arvon & Lyra Velen", "title": "Merry Christmas & Happy New Year", "time": "0:20"},
+    {"src": "/now/two-albums-two-dates.mp4", "poster": "/now/two-albums-two-dates.jpg", "series": "Signal From Orion · AUREN WORLD", "title": "Two Albums, Two Dates", "time": "1:05"},
     {"src": "/now/orion-tachyon-gift.mp4", "poster": "/now/orion-tachyon-gift.jpg", "series": "Signal From Orion", "title": "Tachyon", "time": "0:15"},
-    {"src": "/now/orion-christmas-eve.mp4", "poster": "/now/orion-christmas-eve.jpg", "series": "Signal From Orion", "title": "Christmas Eve Soundtrack", "time": "0:15"},
-    {"src": "/now/auren-3-days.mp4", "poster": "/now/auren-3-days.jpg", "series": "AUREN WORLD · 27.12", "title": "Two Moons Light the Way", "time": "0:13"},
-    {"src": "/now/promptu-christmas-eve.mp4", "poster": "/now/promptu-christmas-eve.jpg", "series": "PROMPTU AI STUDIOS", "title": "Merry Christmas", "time": "0:24"},
-    {"src": "/now/fiesta-dance-christmas-eve.mp4", "poster": "/now/fiesta-dance-christmas-eve.jpg", "series": "QUE NO PARE LA FIESTA", "title": "Dance Through Christmas Eve", "time": "0:15"},
-    {"src": "/now/fiesta-te-lo-digo-bailando.mp4", "poster": "/now/fiesta-te-lo-digo-bailando.jpg", "series": "QUE NO PARE LA FIESTA", "title": "Te lo digo bailando", "time": "0:15"}
+    {"src": "/now/orion-christmas-eve.mp4", "poster": "/now/orion-christmas-eve.jpg", "series": "Signal From Orion", "title": "Christmas Eve Soundtrack", "time": "0:15"}
   ]
 }
