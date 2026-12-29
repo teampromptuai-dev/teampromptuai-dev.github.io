@@ -20,5 +20,11 @@
       "type": "image/png",
       "purpose": "any"
     }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://teampromptuai-dev.github.io/manifest.webmanifest"
+    }
   ]
 }
