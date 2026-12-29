@@ -1,0 +1,14 @@
+{
+  "name": "PROMPTU AI STUDIOS",
+  "short_name": "PROMPTU",
+  "description": "Original AI Music, AI Films & AI SaaS+Tools. Home of Kael Arvon & Lyra Velen.",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070a14",
+  "theme_color": "#070a14",
+  "icons": [
+    {"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/img/icon-a-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

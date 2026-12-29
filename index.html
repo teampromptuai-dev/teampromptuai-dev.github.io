@@ -21,6 +21,7 @@
 <meta name="twitter:description" content="Music · Films · Virtual Worlds. Original AI music, music videos and film chapters, AI security and AI business tools.">
 <meta name="twitter:image" content="https://teampromptuai-dev.github.io/img/og-v3.jpg">
 <meta name="theme-color" content="#070a14">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/img/icon-a.png">
 <link rel="apple-touch-icon" href="/img/icon-a-512.png">
 <link rel="preload" as="image" href="/img/banner.webp">
@@ -197,7 +198,7 @@ h2{color:#2b2722!important}h2::before,h2::after{background:linear-gradient(90deg
 footer,footer *{color:#6f675c}
 .door small{color:rgba(255,255,255,.85)!important}.door b{color:#fff!important}.door em{color:#fff!important}
 .socials a svg,.socials a svg *{fill:#2b2722!important}.socials a img{filter:invert(1) brightness(.2)}
-</style>
+.cta.inst{display:block;width:100%;border:1px solid rgba(233,196,106,.55);background:transparent;cursor:pointer;font:inherit;color:inherit}.insthelp{text-align:center;font-size:14px;line-height:1.5;margin:-4px 12px 14px;color:inherit}.insthelp .es{opacity:.8}</style>
 </head>
 <body>
 <div class="herosky">
@@ -231,6 +232,8 @@ footer,footer *{color:#6f675c}
  <div class="banner" role="img" aria-label="PROMPTU AI STUDIOS · Music · Films · Virtual Worlds"></div>
  <p class="lead">Original AI Music, AI Films &amp; AI SaaS+Tools.<span>Home of Kael Arvon &amp; Lyra Velen</span></p>
  <a class="cta" href="/listen/">Listen free + buy<small>82 songs · Albums 20% off</small></a>
+ <button id="installapp" class="cta inst" type="button">📲 Install the app<small>Instala la app · Un toque, sin buscar</small></button>
+ <p id="insthelp" class="insthelp" hidden></p>
  <div class="ma"></div>
  <a class="door" href="/music/?v=202612232142"><img src="/img/kael-lyra.webp" alt="Kael Arvon and Lyra Velen" width="1000" height="600"><span class="cap"><b>MUSIC</b><small>4 albums · 82 songs · The Collection</small><em>ENTER</em></span></a>
  <a class="door" href="/films/?v=202612232142"><img src="/img/door-films.webp" alt="A village climbing stone steps with torches at dusk" width="1000" height="600" loading="lazy"><span class="cap"><b>FILMS</b><small>Music videos · AUREN chapters</small><em>ENTER</em></span></a>
@@ -296,5 +299,6 @@ if(!reduce){
 
 <script src="/bgm.js?v=9" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3ba6d7d420644875a3208c93a013c916"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/install.js" defer></script>
 </body>
 </html>
