@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-30",
+  "videos": [
+    {"src": "/now/auren-chapter-2.mp4", "poster": "/now/auren-chapter-2.jpg", "series": "AUREN WORLD · Jan 8", "title": "Chapter 2 of the Story That Began with Signal From Orion", "time": "0:24"},
+    {"src": "/now/auren-above-the-clouds.mp4", "poster": "/now/auren-above-the-clouds.jpg", "series": "AUREN WORLD · Jan 8", "title": "Above the Clouds, a New World", "time": "0:25"},
+    {"src": "/now/orion-2-days.mp4", "poster": "/now/orion-2-days.jpg", "series": "Signal From Orion · Jan 1", "title": "2 Days to Signal From Orion", "time": "0:24"},
+    {"src": "/now/real-science-sunflowers.mp4", "poster": "/now/real-science-sunflowers.jpg", "series": "Real Science · AUREN WORLD", "title": "Why Sunflowers Turn Every Seed 137.5°", "time": "1:34"},
+    {"src": "/now/auren-earth-remembers.mp4", "poster": "/now/auren-earth-remembers.jpg", "series": "AUREN WORLD · Jan 8", "title": "The Earth Remembers Her Name", "time": "0:27"},
+    {"src": "/now/real-science-melvin.mp4", "poster": "/now/real-science-melvin.jpg", "series": "Real Science · Signal From Orion", "title": "MELVIN, the AI Behind a Quantum Experiment", "time": "1:07"},
+    {"src": "/now/auren-world-out-now.mp4", "poster": "/now/auren-world-out-now.jpg", "series": "AUREN WORLD · Jan 8", "title": "AUREN WORLD Is Out Now", "time": "0:27"},
+    {"src": "/now/two-albums-two-dates.mp4", "poster": "/now/two-albums-two-dates.jpg", "series": "Signal From Orion · AUREN WORLD", "title": "Two Albums, Two Dates", "time": "0:24"}
+  ]
+}
