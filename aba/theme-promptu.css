@@ -1,0 +1,65 @@
+/* PROMPTU AI STUDIOS · tema claro (crema) del sitio oficial, aplicado a ABA. Va después de style.css. */
+@font-face{font-family:Cinzel;src:url(/cinzel.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Mont;src:url(/mont.woff2) format("woff2");font-display:swap}
+:root{--bg:#f3efe7;--deep:#f7f3ea;--panel:#fff;--line:rgba(0,0,0,.12);--ink:#2b2722;--mute:#6f675c;--gold:#c9a24e;--gold2:#8a6a2a;--blue:#3b6fd8;--ok:#1f7a52;--warn:#9a6a12;--bad:#b3261e;color-scheme:light}
+html,body{background:#f3efe7;color-scheme:light}
+body{font-family:Mont,system-ui,sans-serif;color:var(--ink)}
+h1,h2{font-family:Cinzel,serif;font-weight:700;letter-spacing:.04em;color:#2b2722}
+h1{font-size:clamp(28px,6.5vw,46px);line-height:1.15}
+h2{font-size:clamp(20px,4.4vw,28px)}
+h3,h4,.door b,.steps b,details.stage>summary b,.verdict .big,.hero .es,.nowlist li.on{font-family:Mont,system-ui,sans-serif}
+h4{color:var(--gold2);letter-spacing:.02em}
+p,li{color:#3a352f}.mute{color:var(--mute)}a{color:var(--gold2)}
+/* top bar and back link, like the official pages */
+.top{background:rgba(243,239,231,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,0,0,.08)}
+.brand{color:#2b2722}.brand img{border-radius:12px;box-shadow:0 4px 12px rgba(40,30,10,.18)}
+.lang{border-color:rgba(0,0,0,.15);background:#fff;border-radius:20px}.lang button{color:#6f675c}.lang button[aria-pressed=true]{background:#2b2722;color:#f3efe7}
+.back{display:flex;justify-content:center;padding:16px 0 0}
+.back a{color:#2b2722;font-size:13px;text-decoration:none;border:1px solid rgba(0,0,0,.18);padding:6px 14px;border-radius:20px;background:#fff;letter-spacing:.02em}
+.back a:hover{border-color:#c9a24e}
+/* buttons: dark pill, as on the official site */
+.btn{border-radius:30px;background:#2b2722;border-color:#2b2722;color:#f3efe7;box-shadow:0 6px 18px rgba(40,30,10,.12);transition:transform .2s,box-shadow .2s}
+.btn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 10px 24px rgba(40,30,10,.18)}
+.btn.ghost{background:#fff;color:#2b2722;border-color:rgba(0,0,0,.18);box-shadow:none}
+.btn.plain{background:transparent;border-color:transparent;color:var(--mute);box-shadow:none}
+:focus-visible{outline-color:#c9a24e}
+/* cards and panels: white, soft border, rounded */
+.form,.projects li,.card,details.stage,.verdict,dialog{background:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:0 8px 26px rgba(40,30,10,.07)}
+.form,.verdict{border-radius:22px}.card,.projects li,details.stage{border-radius:20px}
+.card.on{border:2px solid #2b2722}
+input,select,textarea{background:#fff;border-color:rgba(0,0,0,.15);color:#2b2722}
+::placeholder{color:#9a9186}
+.door,.chip{background:#fff;border-color:rgba(0,0,0,.14);color:#2b2722}
+.door[aria-pressed=true],.chip[aria-pressed=true]{background:#2b2722;border-color:#2b2722;color:#f3efe7}.door[aria-pressed=true] span{color:#e9dfcc}
+.steps li{border-top-color:#c9a24e}
+.box,.copybox,pre,.wheel li{background:#f7f3ea}
+.bar{background:rgba(0,0,0,.08)}.bar i{background:linear-gradient(90deg,#c9a24e,#8a6a2a)}
+.num{background:#2b2722;color:#f3efe7}.todo .num{background:#fff;border-color:rgba(0,0,0,.2);color:#6f675c}
+.arrow{color:#8a6a2a}
+.act{background:#2b2722;color:#f3efe7}.act h4{color:#e9c46a}.act p{color:#f3efe7}
+.note{background:#f7ecd3;color:#5b4511}.note.bad{background:#fbe3e0;color:#7a1f17}.note.good{background:#e1f3ea;color:#155c3d}
+.tag{background:#efe8da;color:#2b2722}.t-VERIFIED{background:#e1f3ea;color:#155c3d}.t-INFERRED{background:#e3ecfb;color:#1d3f7a}.t-ASSUMED{background:#f7ecd3;color:#6b4b0c}.t-UNKNOWN{background:#ece9e3;color:#4a443c}.t-SIMULATED{background:#f8e3ec;color:#7a1f47}
+.v-GO .big{color:var(--ok)}.v-COND .big{color:#8a6a2a}.v-STOP .big{color:var(--bad)}
+.sticky{background:rgba(243,239,231,.96);border-top-color:rgba(0,0,0,.08)}
+.spiral .n{fill:#fff;stroke:rgba(0,0,0,.15)}.spiral .d .n{fill:#c9a24e;stroke:#8a6a2a}.spiral .a .n{fill:#2b2722;stroke:#c9a24e}
+.spiral text{fill:#6f675c}.spiral .d text{fill:#2b2722}.spiral .a text{fill:#f3efe7}
+thead th{color:#8a6a2a}
+dialog{color:#2b2722;border-color:#c9a24e}dialog::backdrop{background:rgba(43,39,34,.45)}
+/* the ABA logo is a dark picture: framed like the official logos */
+.gate img,.hero img{border-radius:28px;box-shadow:0 10px 30px rgba(40,30,10,.18)}
+.gate h1+p,.hero .es{color:#8a6a2a}
+.planline{margin-bottom:6px}
+.leaving{background:#fff;border:1px solid #c9a24e;border-radius:22px;padding:20px;box-shadow:0 8px 26px rgba(40,30,10,.07)}
+footer{border-top-color:rgba(0,0,0,.08);color:#6f675c}footer p{color:#6f675c}footer a{color:#2b2722}
+.planline .btn.plain{min-height:0;padding:0;width:auto;font-size:inherit;font-weight:500;color:#6f675c}
+/* Stephen (29 dic 2026): sin negrilla y sin fondos negros */
+body,body *{font-weight:400!important}
+.btn{background:linear-gradient(135deg,#f3d58a,#e9c46a 50%,#c9a24e);border-color:#c9a24e;color:#2b2722;box-shadow:0 6px 18px rgba(201,162,78,.28)}
+.btn:hover:not(:disabled){box-shadow:0 10px 24px rgba(201,162,78,.36)}
+.btn.ghost{background:#fff;border-color:rgba(0,0,0,.18);color:#2b2722;box-shadow:none}
+.lang button[aria-pressed=true]{background:#e9c46a;color:#2b2722}
+.door[aria-pressed=true],.chip[aria-pressed=true]{background:#f6ecd2;border-color:#c9a24e;color:#2b2722}.door[aria-pressed=true] span{color:#6f675c}
+.card.on{border:2px solid #c9a24e}
+.num{background:#e9c46a;color:#2b2722}
+.act{background:#f6ecd2;border:1px solid #c9a24e;color:#2b2722}.act h4{color:#8a6a2a}.act p{color:#2b2722}
+.spiral .a .n{fill:#e9c46a;stroke:#8a6a2a}.spiral .a text{fill:#2b2722}
