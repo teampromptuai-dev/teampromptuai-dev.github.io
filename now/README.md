@@ -6,7 +6,7 @@ Dos listas, mismos archivos de video en esta carpeta; `now.js` reproduce los vid
 Reglas de Stephen (30 dic 2026):
 - Se actualiza dos veces al día, cada 12 h (9:51 y 21:51 hora Guatemala).
 - Lo más nuevo primero.
-- Prioridad (desde enero 2027): videos de FITNESS (AUREN FITNESS) y AUREN CHAPTERS van siempre en las dos secciones mientras estén vigentes; en Now Showing se quedan hasta 24 h, y si hay que recortar por el máximo se sacan primero los otros videos.
+- Prioridad (desde enero 2027): videos de FITNESS (AUREN FITNESS) y AUREN CHAPTERS (incluido su preámbulo, "Chapter 2 of the story that began with Signal From Orion", auren-chapter-2.mp4) van siempre en las dos secciones mientras estén vigentes; en Now Showing se quedan hasta 24 h, y si hay que recortar por el máximo se sacan primero los otros videos.
 - Vigencia: fuera todo video con fechas o tiempos que ya no son ciertos hoy (cuentas regresivas con días equivocados, "coming"/pre-save después del lanzamiento, ofertas vencidas, festivos pasados). Se revisa el texto del post y lo que dice el propio video.
 - Nunca un video que Stephen no haya aprobado ni uno aún no publicado. Nada de audio completo de álbumes sin lanzar.
 
