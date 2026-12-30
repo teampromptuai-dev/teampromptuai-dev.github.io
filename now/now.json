@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "videos": [
+    {"src": "/now/real-science-melvin.mp4", "poster": "/now/real-science-melvin.jpg", "series": "Real Science · Signal From Orion", "title": "MELVIN, the AI Behind a Quantum Experiment", "time": "1:07"},
+    {"src": "/now/auren-world-out-now.mp4", "poster": "/now/auren-world-out-now.jpg", "series": "AUREN WORLD · Jan 8", "title": "AUREN WORLD Is Out Now", "time": "0:27"},
+    {"src": "/now/orion-3-days.mp4", "poster": "/now/orion-3-days.jpg", "series": "Signal From Orion · Jan 1", "title": "3 Days to Signal From Orion", "time": "0:24"},
+    {"src": "/now/two-albums-two-dates.mp4", "poster": "/now/two-albums-two-dates.jpg", "series": "Signal From Orion · AUREN WORLD", "title": "Two Albums, Two Dates", "time": "0:24"},
     {"src": "/now/lyra-new-years-eve.mp4", "poster": "/now/lyra-new-years-eve.jpg", "series": "QUE NO PARE LA FIESTA", "title": "Lyra Is Ready for New Year's Eve", "time": "0:18"},
-    {"src": "/now/orion-4-days.mp4", "poster": "/now/orion-4-days.jpg", "series": "Signal From Orion · Jan 1", "title": "4 Days to Signal From Orion", "time": "0:24"},
-    {"src": "/now/con-sabor-a-manana-domingo.mp4", "poster": "/now/con-sabor-a-manana-domingo.jpg", "series": "CON SABOR A MAÑANA", "title": "A Slow Sunday Between Celebrations", "time": "0:15"},
-    {"src": "/now/auren-world-out-now.mp4", "poster": "/now/auren-world-out-now.jpg", "series": "AUREN WORLD · Jan 8", "title": "AUREN WORLD Is Out Now", "time": "0:22"},
-    {"src": "/now/orion-5-days.mp4", "poster": "/now/orion-5-days.jpg", "series": "Signal From Orion · Jan 1", "title": "5 Days to Signal From Orion", "time": "0:24"},
-    {"src": "/now/real-science-melvin.mp4", "poster": "/now/real-science-melvin.jpg", "series": "Real Science · Signal From Orion", "title": "MELVIN, the AI Behind a Quantum Experiment", "time": "1:36"}
+    {"src": "/now/orion-4-days.mp4", "poster": "/now/orion-4-days.jpg", "series": "Signal From Orion · Jan 1", "title": "4 Days to Signal From Orion", "time": "0:24"}
   ]
 }
