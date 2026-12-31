@@ -1,13 +1,61 @@
 {
   "updated": "2026-12-31",
   "videos": [
-    {"src": "/now/real-science-riemann.mp4", "poster": "/now/real-science-riemann.jpg", "series": "Real Science · Signal From Orion", "title": "An AI Helped Prove the Riemann Hypothesis", "time": "1:36"},
-    {"src": "/now/nye-warm-up.mp4", "poster": "/now/nye-warm-up.jpg", "series": "Signal From Orion · New Year's Eve", "title": "New Year's Eve Warm-Up with Kael", "time": "0:18"},
-    {"src": "/now/auren-chapter-2.mp4", "poster": "/now/auren-chapter-2.jpg", "series": "AUREN WORLD · Jan 8", "title": "Chapter 2 of the Story That Began with Signal From Orion", "time": "0:24"},
-    {"src": "/now/auren-above-the-clouds.mp4", "poster": "/now/auren-above-the-clouds.jpg", "series": "AUREN WORLD · Jan 8", "title": "Above the Clouds, a New World", "time": "0:25"},
-    {"src": "/now/real-science-sunflowers.mp4", "poster": "/now/real-science-sunflowers.jpg", "series": "Real Science · AUREN WORLD", "title": "Why Sunflowers Turn Every Seed 137.5°", "time": "1:34"},
-    {"src": "/now/auren-earth-remembers.mp4", "poster": "/now/auren-earth-remembers.jpg", "series": "AUREN WORLD · Jan 8", "title": "The Earth Remembers Her Name", "time": "0:27"},
-    {"src": "/now/real-science-melvin.mp4", "poster": "/now/real-science-melvin.jpg", "series": "Real Science · Signal From Orion", "title": "MELVIN, the AI Behind a Quantum Experiment", "time": "1:07"},
-    {"src": "/now/auren-world-out-now.mp4", "poster": "/now/auren-world-out-now.jpg", "series": "AUREN WORLD · Jan 8", "title": "AUREN WORLD Is Out Now", "time": "0:27"}
+    {
+      "src": "/now/feliz-ano-nuevo-2027.mp4",
+      "poster": "/now/feliz-ano-nuevo-2027.jpg",
+      "series": "PROMPTU AI STUDIOS · New Year 2027",
+      "title": "Happy New Year 2027 · Feliz Año Nuevo · Frohes Neues Jahr",
+      "time": "0:18"
+    },
+    {
+      "src": "/now/real-science-riemann.mp4",
+      "poster": "/now/real-science-riemann.jpg",
+      "series": "Real Science · Signal From Orion",
+      "title": "An AI Helped Prove the Riemann Hypothesis",
+      "time": "1:36"
+    },
+    {
+      "src": "/now/nye-warm-up.mp4",
+      "poster": "/now/nye-warm-up.jpg",
+      "series": "Signal From Orion · New Year's Eve",
+      "title": "New Year's Eve Warm-Up with Kael",
+      "time": "0:18"
+    },
+    {
+      "src": "/now/auren-chapter-2.mp4",
+      "poster": "/now/auren-chapter-2.jpg",
+      "series": "AUREN WORLD · Jan 8",
+      "title": "Chapter 2 of the Story That Began with Signal From Orion",
+      "time": "0:24"
+    },
+    {
+      "src": "/now/auren-above-the-clouds.mp4",
+      "poster": "/now/auren-above-the-clouds.jpg",
+      "series": "AUREN WORLD · Jan 8",
+      "title": "Above the Clouds, a New World",
+      "time": "0:25"
+    },
+    {
+      "src": "/now/real-science-sunflowers.mp4",
+      "poster": "/now/real-science-sunflowers.jpg",
+      "series": "Real Science · AUREN WORLD",
+      "title": "Why Sunflowers Turn Every Seed 137.5°",
+      "time": "1:34"
+    },
+    {
+      "src": "/now/auren-earth-remembers.mp4",
+      "poster": "/now/auren-earth-remembers.jpg",
+      "series": "AUREN WORLD · Jan 8",
+      "title": "The Earth Remembers Her Name",
+      "time": "0:27"
+    },
+    {
+      "src": "/now/real-science-melvin.mp4",
+      "poster": "/now/real-science-melvin.jpg",
+      "series": "Real Science · Signal From Orion",
+      "title": "MELVIN, the AI Behind a Quantum Experiment",
+      "time": "1:07"
+    }
   ]
 }
