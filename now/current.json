@@ -9,6 +9,27 @@
       "time": "0:18"
     },
     {
+      "src": "/now/two-albums-two-dates.mp4",
+      "poster": "/now/two-albums-two-dates.jpg",
+      "series": "Signal From Orion · Jan 1 · AUREN WORLD · Jan 8",
+      "title": "Two Albums, Two Dates",
+      "time": "1:05"
+    },
+    {
+      "src": "/now/auren-tonight-we-gather.mp4",
+      "poster": "/now/auren-tonight-we-gather.jpg",
+      "series": "AUREN WORLD · New Year's Eve",
+      "title": "Tonight We Gather · Welcome 2027",
+      "time": "0:27"
+    },
+    {
+      "src": "/now/signal-tonight-midnight.mp4",
+      "poster": "/now/signal-tonight-midnight.jpg",
+      "series": "Signal From Orion · Jan 1",
+      "title": "Tonight at Midnight",
+      "time": "0:24"
+    },
+    {
       "src": "/now/real-science-riemann.mp4",
       "poster": "/now/real-science-riemann.jpg",
       "series": "Real Science · Signal From Orion",
@@ -35,27 +56,6 @@
       "series": "AUREN WORLD · Jan 8",
       "title": "Above the Clouds, a New World",
       "time": "0:25"
-    },
-    {
-      "src": "/now/real-science-sunflowers.mp4",
-      "poster": "/now/real-science-sunflowers.jpg",
-      "series": "Real Science · AUREN WORLD",
-      "title": "Why Sunflowers Turn Every Seed 137.5°",
-      "time": "1:34"
-    },
-    {
-      "src": "/now/auren-earth-remembers.mp4",
-      "poster": "/now/auren-earth-remembers.jpg",
-      "series": "AUREN WORLD · Jan 8",
-      "title": "The Earth Remembers Her Name",
-      "time": "0:27"
-    },
-    {
-      "src": "/now/real-science-melvin.mp4",
-      "poster": "/now/real-science-melvin.jpg",
-      "series": "Real Science · Signal From Orion",
-      "title": "MELVIN, the AI Behind a Quantum Experiment",
-      "time": "1:07"
     }
   ]
 }
