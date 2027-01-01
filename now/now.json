@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "videos": [
     {
       "src": "/now/feliz-ano-nuevo-2027.mp4",
@@ -7,27 +7,6 @@
       "series": "PROMPTU AI STUDIOS · New Year 2027",
       "title": "Happy New Year 2027 · Feliz Año Nuevo · Frohes Neues Jahr",
       "time": "0:18"
-    },
-    {
-      "src": "/now/two-albums-two-dates.mp4",
-      "poster": "/now/two-albums-two-dates.jpg",
-      "series": "Signal From Orion · Jan 1 · AUREN WORLD · Jan 8",
-      "title": "Two Albums, Two Dates",
-      "time": "1:05"
-    },
-    {
-      "src": "/now/auren-tonight-we-gather.mp4",
-      "poster": "/now/auren-tonight-we-gather.jpg",
-      "series": "AUREN WORLD · New Year's Eve",
-      "title": "Tonight We Gather · Welcome 2027",
-      "time": "0:27"
-    },
-    {
-      "src": "/now/signal-tonight-midnight.mp4",
-      "poster": "/now/signal-tonight-midnight.jpg",
-      "series": "Signal From Orion · Jan 1",
-      "title": "Tonight at Midnight",
-      "time": "0:24"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "videos": [
     {
       "src": "/now/feliz-ano-nuevo-2027.mp4",
@@ -9,39 +9,11 @@
       "time": "0:18"
     },
     {
-      "src": "/now/two-albums-two-dates.mp4",
-      "poster": "/now/two-albums-two-dates.jpg",
-      "series": "Signal From Orion · Jan 1 · AUREN WORLD · Jan 8",
-      "title": "Two Albums, Two Dates",
-      "time": "1:05"
-    },
-    {
-      "src": "/now/auren-tonight-we-gather.mp4",
-      "poster": "/now/auren-tonight-we-gather.jpg",
-      "series": "AUREN WORLD · New Year's Eve",
-      "title": "Tonight We Gather · Welcome 2027",
-      "time": "0:27"
-    },
-    {
-      "src": "/now/signal-tonight-midnight.mp4",
-      "poster": "/now/signal-tonight-midnight.jpg",
-      "series": "Signal From Orion · Jan 1",
-      "title": "Tonight at Midnight",
-      "time": "0:24"
-    },
-    {
       "src": "/now/real-science-riemann.mp4",
       "poster": "/now/real-science-riemann.jpg",
       "series": "Real Science · Signal From Orion",
       "title": "An AI Helped Prove the Riemann Hypothesis",
       "time": "1:36"
-    },
-    {
-      "src": "/now/nye-warm-up.mp4",
-      "poster": "/now/nye-warm-up.jpg",
-      "series": "Signal From Orion · New Year's Eve",
-      "title": "New Year's Eve Warm-Up with Kael",
-      "time": "0:18"
     },
     {
       "src": "/now/auren-chapter-2.mp4",
