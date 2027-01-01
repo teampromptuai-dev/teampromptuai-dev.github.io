@@ -204,6 +204,22 @@ h2{color:#2b2722!important}h2::before,h2::after{background:linear-gradient(90deg
 footer,footer *{color:#6f675c}
 .door small{color:rgba(255,255,255,.85)!important}.door b{color:#fff!important}.door em{color:#fff!important}
 .socials a svg,.socials a svg *{fill:#2b2722!important}.socials a img{filter:invert(1) brightness(.2)}
+
+/* Colección en vivo: fondo claro, vinilos girando */
+.coll{position:relative;padding:22px 10px 18px;text-align:center;background:radial-gradient(120% 90% at 50% 0%,#fffdf8 0%,#f6efe1 55%,#efe4cf 100%);border-bottom:1px solid rgba(160,130,70,.18);overflow:hidden}
+.coll::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);transform:translateX(-100%);animation:collshine 7s ease-in-out infinite;pointer-events:none}
+.coll h3{margin:0;font-family:Cinzel,serif;font-weight:700;font-size:clamp(17px,5.2vw,30px);letter-spacing:.05em;white-space:nowrap;background:linear-gradient(180deg,#c9a24c,#9a7428);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.coll .sub{display:block;margin-top:4px;font-size:13px;letter-spacing:.06em;color:#7a6a4d!important}
+.coll .vin{display:flex;justify-content:center;margin:16px auto 6px;max-width:520px}
+.coll .disc{position:relative;width:26%;max-width:130px;aspect-ratio:1;margin:0 -2.2%;border-radius:50%;background:repeating-radial-gradient(circle,#1a1714 0 2px,#26221d 2px 4px);box-shadow:0 8px 18px rgba(60,40,10,.28),inset 0 0 0 2px rgba(255,255,255,.05);animation:collspin 9s linear infinite}
+.coll .disc:nth-child(2){animation-duration:11s}.coll .disc:nth-child(3){animation-duration:10s}.coll .disc:nth-child(4){animation-duration:12s}
+.coll .disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 40deg,rgba(255,255,255,.18) 55deg,transparent 75deg 220deg,rgba(255,255,255,.12) 235deg,transparent 255deg);pointer-events:none;z-index:2}
+.coll .disc img{position:absolute;inset:27%;width:46%;height:46%;border-radius:50%;object-fit:cover;z-index:1}
+.coll .disc::after{content:"";position:absolute;left:50%;top:50%;width:7%;height:7%;margin:-3.5%;border-radius:50%;background:#f6efe1;z-index:3;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.coll .names{margin-top:10px;font-size:12px;line-height:1.5;color:#5b5041!important}
+@keyframes collspin{to{transform:rotate(360deg)}}
+@keyframes collshine{0%,55%{transform:translateX(-100%)}85%,100%{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){.coll .disc,.coll::after{animation:none}}
 </style>
 </head>
 <body>
@@ -265,7 +281,11 @@ footer,footer *{color:#6f675c}
 
  <h2 id="collection">THE COLLECTION</h2>
  <a class="feature" href="https://promptuai.gumroad.com/l/opgwbz/COLLECTION3PLUS1">
-  <img src="/img/collection.webp" alt="PROMPTU Collection, 4 albums" width="800" height="342" loading="lazy">
+  <div class="coll" role="img" aria-label="PROMPTU Collection, 4 albums, 82 songs">
+  <h3>PROMPTU COLLECTION</h3><span class="sub">4 albums · 82 songs</span>
+  <div class="vin"><span class="disc"><img src="/img/fiesta.webp" alt="" loading="lazy"></span><span class="disc"><img src="/img/manana.webp" alt="" loading="lazy"></span><span class="disc"><img src="/img/signal.webp" alt="" loading="lazy"></span><span class="disc"><img src="/img/auren.webp" alt="" loading="lazy"></span></div>
+  <div class="names">Que No Pare la Fiesta · Con Sabor a Mañana<br>Signal From Orion · AUREN WORLD</div>
+ </div>
   <p><span class="badge">BEST VALUE</span><b style="display:block">💿 Full Collection<br>4 albums · 82 songs</b><small>20% off</small></p>
  </a>
 
